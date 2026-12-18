@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#0f172a" />
+  <title>Batteriemanagement</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='8' y='18' width='44' height='30' rx='6' fill='%2322c55e'/%3E%3Crect x='52' y='26' width='6' height='14' rx='2' fill='%2322c55e'/%3E%3C/svg%3E" />
+  <script src="cbor.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <svg class="brand-icon" viewBox="0 0 64 64" aria-hidden="true">
+          <rect x="7" y="16" width="46" height="32" rx="7" fill="none" stroke="currentColor" stroke-width="4"/>
+          <rect x="53" y="25" width="5" height="14" rx="2" fill="currentColor"/>
+          <path d="M31 22 22 36h8l-2 10 11-15h-8l2-9z" fill="currentColor"/>
+        </svg>
+        <div>
+          <h1>Batteriemanagement</h1>
+          <p class="subtitle" id="subtitle">PB7170 · LiFePO₄</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <span id="connection" class="pill pill-wait" role="status" aria-live="polite">
+          <span class="dot"></span><span id="connectionText">Verbinde …</span>
+        </span>
+        <button id="allOn" class="btn btn-outline" type="button">
+          Alles Ein
+        </button>
+        <button id="allOff" class="btn btn-outline" type="button">
+          Alles Aus
+        </button>
+        <button id="clearAll" class="btn btn-warn" type="button">
+          Fehler quittieren
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="card overview" aria-labelledby="overviewTitle">
+        <div class="overview-head">
+          <div>
+            <h2 id="overviewTitle">Gesamtbatterie</h2>
+            <p id="overviewHint" class="muted">Warte auf Messwerte …</p>
+          </div>
+          <div id="globalFaults" class="chip-row" aria-live="polite"></div>
+        </div>
+
+        <div class="overview-grid">
+          <div class="soc-wrap">
+            <svg class="soc-ring" viewBox="0 0 120 120" aria-hidden="true">
+              <circle class="ring-track" cx="60" cy="60" r="52"></circle>
+              <circle id="socRing" class="ring-value" cx="60" cy="60" r="52"></circle>
+            </svg>
+            <div class="soc-label">
+              <strong id="totalSoc">–</strong>
+              <span>SOC</span>
+            </div>
+          </div>
+
+          <dl class="metrics">
+            <div class="metric">
+              <dt>Busspannung</dt>
+              <dd><span id="busVoltage">–</span> <small>V</small></dd>
+            </div>
+            <div class="metric">
+              <dt>Summenstrom</dt>
+              <dd><span id="totalCurrent">–</span> <small>A</small></dd>
+            </div>
+            <div class="metric">
+              <dt>Leistung</dt>
+              <dd><span id="totalPower">–</span> <small>W</small></dd>
+            </div>
+            <div class="metric">
+              <dt>Entladelimit</dt>
+              <dd><span id="totalDischargeLimit">–</span> <small>A</small></dd>
+            </div>
+            <div class="metric">
+              <dt>Strings online</dt>
+              <dd><span id="onlinePacks">–</span> <small>/ <span id="packCount">–</span></small></dd>
+            </div>
+            <div class="metric">
+              <dt>Letzte Messung</dt>
+              <dd><span id="dataAge">–</span></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="bar-block">
+          <div class="bar-head"><span>Ladezustand</span><span id="totalSocText">–</span></div>
+          <div class="bar"><span id="totalSocBar" class="bar-fill green"></span></div>
+          <div class="bar-head"><span>Stromauslastung</span><span id="totalUtilText">–</span></div>
+          <div class="bar bipolar">
+            <span id="totalUtilDischarge" class="bar-fill side-discharge blue"></span>
+            <span id="totalUtilCharge" class="bar-fill side-charge green"></span>
+            <span class="bipolar-zero"></span>
+          </div>
+          <div class="bar-scale"><span>-100 %</span><span>0</span><span>+100 %</span></div>
+          <div class="bar-head"><span>Gesamtentladestrom</span><span id="totalDischargeLimitText">–</span></div>
+          <div class="bar"><span id="totalDischargeLimitBar" class="bar-fill blue"></span></div>
+          <div class="bar-scale"><span>0 A</span><span>Gesamtlimit</span><span id="totalDischargeLimitMax">–</span></div>
+        </div>
+      </section>
+
+      <div id="packGrid" class="pack-grid" aria-live="polite"></div>
+
+      <div id="emptyState" class="card empty hidden">
+        <h2>Keine Verbindung zu bmsd</h2>
+        <p class="muted">bmsd ist nicht erreichbar. Prüfe, ob der Daemon läuft und
+          der Shared Memory <code>/bmsd_v1</code> existiert.</p>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <span>bmswebd · CBOR-API unter <code>/api/v1/data</code></span>
+      <span id="footerCycle" class="muted">Zyklus –</span>
+    </footer>
+  </div>
+
+  <div id="toasts" class="toasts" aria-live="assertive" aria-atomic="true"></div>
+
+  <template id="packTemplate">
+    <article class="card pack">
+      <div class="pack-head">
+        <div class="pack-title">
+          <span class="state-dot" data-role="dot"></span>
+          <h2 data-role="name">String</h2>
+          <span class="pill" data-role="state">–</span>
+        </div>
+        <div class="pack-head-right">
+          <span class="muted" data-role="volt-current">–</span>
+        </div>
+      </div>
+
+      <div class="pack-bars">
+        <div class="bar-block compact">
+          <div class="bar-head"><span>SOC</span><span data-role="soc-text">–</span></div>
+          <div class="bar"><span class="bar-fill green" data-role="soc-bar"></span></div>
+        </div>
+      </div>
+
+      <div class="metric-grid">
+        <div class="mini"><span>Spannung</span><strong data-role="voltage">–</strong></div>
+        <div class="mini"><span>Strom</span><strong data-role="current">–</strong></div>
+        <div class="mini"><span>Zell-Delta</span><strong data-role="delta">–</strong></div>
+        <div class="mini"><span>Zyklen</span><strong data-role="cycles">–</strong></div>
+        <div class="mini"><span>Kapazität</span><strong data-role="capacity">–</strong></div>
+        <div class="mini"><span>Ø-Temp</span><strong data-role="temp-avg">–</strong></div>
+      </div>
+
+      <div class="section-title">
+        <span>MOSFETs</span>
+        <span class="muted" data-role="mos-hint"></span>
+      </div>
+      <div class="mos-grid">
+        <div class="mos-row">
+          <span class="mos-label">Laden</span>
+          <span class="pill" data-role="charge-pill">–</span>
+          <button class="btn btn-small btn-outline" data-action="charge-on" type="button">EIN</button>
+          <button class="btn btn-small btn-outline" data-action="charge-off" type="button">AUS</button>
+        </div>
+        <div class="mos-row">
+          <span class="mos-label">Entladen</span>
+          <span class="pill" data-role="discharge-pill">–</span>
+          <button class="btn btn-small btn-outline" data-action="discharge-on" type="button">EIN</button>
+          <button class="btn btn-small btn-outline" data-action="discharge-off" type="button">AUS</button>
+        </div>
+        <div class="mos-row">
+          <span class="mos-label">Vorladen</span>
+          <span class="pill" data-role="precharge-pill">–</span>
+        </div>
+      </div>
+
+      <div class="limit-grid">
+        <div class="limit-block">
+          <div class="bar-head">
+            <span>Ladeauslastung</span><span data-role="charge-util">–</span>
+          </div>
+          <div class="bar"><span class="bar-fill green" data-role="charge-bar"></span></div>
+          <span class="muted small" data-role="charge-limit">–</span>
+        </div>
+        <div class="limit-block">
+          <div class="bar-head">
+            <span>Entladeauslastung</span><span data-role="discharge-util">–</span>
+          </div>
+          <div class="bar"><span class="bar-fill blue" data-role="discharge-bar"></span></div>
+          <span class="muted small" data-role="discharge-limit">–</span>
+        </div>
+      </div>
+
+      <div class="chip-row" data-role="faults"></div>
+      <div class="chip-row" data-role="warnings"></div>
+
+      <div class="section-title">
+        <span>Zellen</span><span class="muted" data-role="cell-summary"></span>
+      </div>
+      <div class="cell-grid" data-role="cells"></div>
+
+      <div class="section-title"><span>Temperaturen</span></div>
+      <div class="temp-grid" data-role="temps"></div>
+
+      <div class="pack-foot">
+        <span class="muted" data-role="afe-detail">–</span>
+        <button class="btn btn-small btn-warn" data-action="clear" type="button">
+          Fehler löschen
+        </button>
+      </div>
+    </article>
+  </template>
+</body>
+</html>

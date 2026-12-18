@@ -1,0 +1,94 @@
+17:25:14.670 INFO  Simulation aktiv (6 Packs, Last 30.0 A)
+17:25:14.670 INFO  bmsd bereit: 6 Packs, Zyklus 250 ms, ShMem /bmsd_fault
+17:25:14.920 INFO  Pack 1: PB7170 erkannt (TOP_STATUS=0x6000)
+17:25:14.920 INFO  Pack 1: AFE PROBE -> CONFIGURE
+17:25:14.920 INFO  Pack 2: PB7170 erkannt (TOP_STATUS=0x6000)
+17:25:14.920 INFO  Pack 2: AFE PROBE -> CONFIGURE
+17:25:14.920 INFO  Pack 3: PB7170 erkannt (TOP_STATUS=0x6000)
+17:25:14.920 INFO  Pack 3: AFE PROBE -> CONFIGURE
+17:25:14.920 INFO  Pack 4: PB7170 erkannt (TOP_STATUS=0x6000)
+17:25:14.920 INFO  Pack 4: AFE PROBE -> CONFIGURE
+17:25:14.920 INFO  Pack 5: PB7170 erkannt (TOP_STATUS=0x6000)
+17:25:14.920 INFO  Pack 5: AFE PROBE -> CONFIGURE
+17:25:14.920 INFO  Pack 6: PB7170 erkannt (TOP_STATUS=0x6000)
+17:25:14.920 INFO  Pack 6: AFE PROBE -> CONFIGURE
+17:25:15.170 INFO  Pack 1: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+17:25:15.170 INFO  Pack 2: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+17:25:15.170 INFO  Pack 3: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+17:25:15.170 INFO  Pack 4: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+17:25:15.170 INFO  Pack 5: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+17:25:15.170 INFO  Pack 6: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+17:25:15.920 INFO  Pack 1: Diagnose erfolgreich
+17:25:15.920 INFO  Pack 1: AFE DIAGNOSE -> READY
+17:25:15.920 INFO  Pack 2: Diagnose erfolgreich
+17:25:15.920 INFO  Pack 2: AFE DIAGNOSE -> READY
+17:25:15.920 INFO  Pack 3: Diagnose erfolgreich
+17:25:15.920 INFO  Pack 3: AFE DIAGNOSE -> READY
+17:25:15.920 INFO  Pack 4: Diagnose erfolgreich
+17:25:15.920 INFO  Pack 4: AFE DIAGNOSE -> READY
+17:25:15.920 INFO  Pack 5: Diagnose erfolgreich
+17:25:15.920 INFO  Pack 5: AFE DIAGNOSE -> READY
+17:25:15.920 INFO  Pack 6: Diagnose erfolgreich
+17:25:15.920 INFO  Pack 6: AFE DIAGNOSE -> READY
+17:25:16.170 INFO  Pack 1: AFE READY -> RUN
+17:25:16.170 INFO  Pack 2: AFE READY -> RUN
+17:25:16.170 INFO  Pack 3: AFE READY -> RUN
+17:25:16.170 INFO  Pack 4: AFE READY -> RUN
+17:25:16.170 INFO  Pack 5: AFE READY -> RUN
+17:25:16.170 INFO  Pack 6: AFE READY -> RUN
+17:25:16.420 WARN  Pack 1: aktiver Fehler PACK_OVER_TEMP,DIE_OVER_TEMP,HW_OVER_TEMP
+17:25:16.420 INFO  Pack 1: Leistungsstufe FAULT
+17:25:17.420 INFO  Pack 1: Fehler quittiert
+17:25:17.420 INFO  Pack 1: AFE RUN -> PROBE: Quittierung
+17:25:17.420 INFO  Pack 1: PB7170 erkannt (TOP_STATUS=0x6000)
+17:25:17.420 INFO  Pack 1: AFE PROBE -> CONFIGURE
+17:25:17.670 INFO  Pack 1: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+17:25:17.670 INFO  Pack 2: Fehler quittiert
+17:25:17.670 INFO  Pack 2: AFE RUN -> PROBE: Quittierung
+17:25:17.670 INFO  Pack 2: PB7170 erkannt (TOP_STATUS=0x6000)
+17:25:17.670 INFO  Pack 2: AFE PROBE -> CONFIGURE
+17:25:17.920 INFO  Pack 2: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+17:25:17.920 INFO  Pack 3: Fehler quittiert
+17:25:17.920 INFO  Pack 3: AFE RUN -> PROBE: Quittierung
+17:25:17.920 INFO  Pack 3: PB7170 erkannt (TOP_STATUS=0x6000)
+17:25:17.920 INFO  Pack 3: AFE PROBE -> CONFIGURE
+17:25:18.170 INFO  Pack 3: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+17:25:18.170 INFO  Pack 4: Fehler quittiert
+17:25:18.170 INFO  Pack 4: AFE RUN -> PROBE: Quittierung
+17:25:18.170 INFO  Pack 4: PB7170 erkannt (TOP_STATUS=0x6000)
+17:25:18.170 INFO  Pack 4: AFE PROBE -> CONFIGURE
+17:25:18.420 INFO  Pack 1: Diagnose erfolgreich
+17:25:18.420 INFO  Pack 1: AFE DIAGNOSE -> READY
+17:25:18.420 INFO  Pack 4: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+17:25:18.420 INFO  Pack 5: Fehler quittiert
+17:25:18.420 INFO  Pack 5: AFE RUN -> PROBE: Quittierung
+17:25:18.420 INFO  Pack 5: PB7170 erkannt (TOP_STATUS=0x6000)
+17:25:18.420 INFO  Pack 5: AFE PROBE -> CONFIGURE
+17:25:18.670 INFO  Pack 1: AFE READY -> RUN
+17:25:18.670 INFO  Pack 2: Diagnose erfolgreich
+17:25:18.670 INFO  Pack 2: AFE DIAGNOSE -> READY
+17:25:18.670 INFO  Pack 5: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+17:25:18.670 INFO  Pack 6: Fehler quittiert
+17:25:18.670 INFO  Pack 6: AFE RUN -> PROBE: Quittierung
+17:25:18.670 INFO  Pack 6: PB7170 erkannt (TOP_STATUS=0x6000)
+17:25:18.670 INFO  Pack 6: AFE PROBE -> CONFIGURE
+17:25:18.920 WARN  Pack 1: aktiver Fehler PACK_OVER_TEMP,DIE_OVER_TEMP,HW_OVER_TEMP
+17:25:18.920 INFO  Pack 1: Leistungsstufe FAULT
+17:25:18.920 INFO  Pack 2: AFE READY -> RUN
+17:25:18.920 INFO  Pack 3: Diagnose erfolgreich
+17:25:18.920 INFO  Pack 3: AFE DIAGNOSE -> READY
+17:25:18.920 INFO  Pack 6: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+17:25:19.170 INFO  Pack 3: AFE READY -> RUN
+17:25:19.170 INFO  Pack 4: Diagnose erfolgreich
+17:25:19.170 INFO  Pack 4: AFE DIAGNOSE -> READY
+17:25:19.420 WARN  Busspannung ungueltig (-7) - Vorladung gesperrt
+17:25:19.420 INFO  Pack 4: AFE READY -> RUN
+17:25:19.420 INFO  Pack 5: Diagnose erfolgreich
+17:25:19.420 INFO  Pack 5: AFE DIAGNOSE -> READY
+17:25:19.670 INFO  Pack 5: AFE READY -> RUN
+17:25:19.670 INFO  Pack 6: Diagnose erfolgreich
+17:25:19.670 INFO  Pack 6: AFE DIAGNOSE -> READY
+17:25:19.920 INFO  Pack 6: AFE READY -> RUN
+17:25:24.669 INFO  Signal 15: fahre herunter
+17:25:24.669 INFO  bmsd wird beendet
+17:25:24.691 INFO  Persistente Zustände gespeichert

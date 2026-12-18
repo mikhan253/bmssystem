@@ -1,0 +1,39 @@
+#!/bin/sh
+# Beispiel für BusyBox-Init (Buildroot). Nach /etc/init.d/S91bms kopieren
+# und ausführbar machen. Pfade ggf. anpassen.
+
+DAEMON_DIR=/usr/bin
+CONF=/etc/bmsd
+STATE=/var/lib/bmsd
+WEBROOT=/usr/share/bmswebd
+SHM=/bmsd_v1
+MON_SOCK=/run/bmsmonitord.sock
+
+case "$1" in
+start)
+    echo "Starte BMS ..."
+    mkdir -p "$STATE"
+    "$DAEMON_DIR/bmsd" -c "$CONF" --state-dir "$STATE" -s "$SHM" &
+    sleep 1
+    "$DAEMON_DIR/bmsmonitord" -c "$CONF" -s "$SHM" -S "$MON_SOCK" &
+    "$DAEMON_DIR/bmswebd" -c "$CONF" -s "$SHM" -r "$WEBROOT" -p 8080 &
+    ;;
+stop)
+    echo "Stoppe BMS ..."
+    killall bmswebd 2>/dev/null
+    killall bmsmonitord 2>/dev/null
+    killall bmsd 2>/dev/null
+    # bmsd speichert seinen Zustand bei SIGTERM.
+    sleep 1
+    ;;
+restart)
+    "$0" stop
+    "$0" start
+    ;;
+*)
+    echo "Verwendung: $0 {start|stop|restart}"
+    exit 1
+    ;;
+esac
+
+exit 0

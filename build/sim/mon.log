@@ -1,0 +1,146 @@
+16:56:18.034 WARN  Monitor-Socket '/tmp/bmsmon.sock' nicht anlegbar - Weiterbetrieb ohne Datenverteilung
+16:56:18.034 WARN  Warte auf bmsd (ShMem /bmsd_v1, Fehler -9)
+16:56:18.534 INFO  Mit bmsd verbunden (/bmsd_v1)
+16:56:18.534 INFO  Busspannung wieder gueltig
+16:56:18.535 WARN  Pack 1: keine gueltigen Messwerte
+Busspannung wieder gueltig
+Pack 1: keine gueltigen Messwerte
+cycle=1 bus=46.39V valid=1 current=0.0A soc=0.0% soh=0.0% faults=0 | P1 65.4%/0.0A/CONFIGURE | P2 63.0%/0.0A/CONFIGURE | P3 60.5%/0.0A/CONFIGURE | P4 58.7%/0.0A/CONFIGURE | P5 57.0%/0.0A/CONFIGURE | P6 54.9%/0.0A/CONFIGURE
+16:56:18.535 INFO  Pack 1: AFE-Zustand DIAGNOSE
+16:56:18.535 INFO  Pack 2: AFE-Zustand DIAGNOSE
+16:56:18.535 INFO  Pack 3: AFE-Zustand DIAGNOSE
+16:56:18.536 INFO  Pack 4: AFE-Zustand DIAGNOSE
+16:56:18.536 INFO  Pack 5: AFE-Zustand DIAGNOSE
+16:56:18.536 INFO  Pack 6: AFE-Zustand DIAGNOSE
+Pack 1: AFE-Zustand DIAGNOSE
+Pack 2: AFE-Zustand DIAGNOSE
+Pack 3: AFE-Zustand DIAGNOSE
+Pack 4: AFE-Zustand DIAGNOSE
+Pack 5: AFE-Zustand DIAGNOSE
+Pack 6: AFE-Zustand DIAGNOSE
+cycle=2 bus=40.94V valid=1 current=0.0A soc=0.0% soh=0.0% faults=0 | P1 65.4%/0.0A/DIAGNOSE | P2 63.0%/0.0A/DIAGNOSE | P3 60.5%/0.0A/DIAGNOSE | P4 58.7%/0.0A/DIAGNOSE | P5 57.0%/0.0A/DIAGNOSE | P6 54.9%/0.0A/DIAGNOSE
+cycle=3 bus=36.13V valid=1 current=0.0A soc=0.0% soh=0.0% faults=0 | P1 65.4%/0.0A/DIAGNOSE | P2 63.0%/0.0A/DIAGNOSE | P3 60.5%/0.0A/DIAGNOSE | P4 58.7%/0.0A/DIAGNOSE | P5 57.0%/0.0A/DIAGNOSE | P6 54.9%/0.0A/DIAGNOSE
+cycle=4 bus=31.88V valid=1 current=0.0A soc=0.0% soh=0.0% faults=0 | P1 65.4%/0.0A/DIAGNOSE | P2 63.0%/0.0A/DIAGNOSE | P3 60.5%/0.0A/DIAGNOSE | P4 58.7%/0.0A/DIAGNOSE | P5 57.0%/0.0A/DIAGNOSE | P6 54.9%/0.0A/DIAGNOSE
+16:56:19.286 INFO  Pack 1: AFE-Zustand READY
+16:56:19.286 INFO  Pack 2: AFE-Zustand READY
+16:56:19.286 INFO  Pack 3: AFE-Zustand READY
+16:56:19.286 INFO  Pack 4: AFE-Zustand READY
+16:56:19.286 INFO  Pack 5: AFE-Zustand READY
+16:56:19.286 INFO  Pack 6: AFE-Zustand READY
+Pack 1: AFE-Zustand READY
+Pack 2: AFE-Zustand READY
+Pack 3: AFE-Zustand READY
+Pack 4: AFE-Zustand READY
+Pack 5: AFE-Zustand READY
+Pack 6: AFE-Zustand READY
+cycle=5 bus=28.14V valid=1 current=0.0A soc=0.0% soh=0.0% faults=0 | P1 65.4%/0.0A/READY | P2 63.0%/0.0A/READY | P3 60.5%/0.0A/READY | P4 58.7%/0.0A/READY | P5 57.0%/0.0A/READY | P6 54.9%/0.0A/READY
+16:56:19.535 INFO  Pack 1: AFE-Zustand RUN
+16:56:19.536 INFO  Pack 2: AFE-Zustand RUN
+16:56:19.536 INFO  Pack 3: AFE-Zustand RUN
+16:56:19.536 INFO  Pack 4: AFE-Zustand RUN
+16:56:19.536 INFO  Pack 5: AFE-Zustand RUN
+16:56:19.536 INFO  Pack 6: AFE-Zustand RUN
+Pack 1: AFE-Zustand RUN
+Pack 2: AFE-Zustand RUN
+Pack 3: AFE-Zustand RUN
+Pack 4: AFE-Zustand RUN
+Pack 5: AFE-Zustand RUN
+Pack 6: AFE-Zustand RUN
+cycle=6 bus=24.83V valid=1 current=0.0A soc=0.0% soh=0.0% faults=0 | P1 65.4%/0.0A/RUN | P2 63.0%/0.0A/RUN | P3 60.5%/0.0A/RUN | P4 58.7%/0.0A/RUN | P5 57.0%/0.0A/RUN | P6 54.9%/0.0A/RUN
+cycle=7 bus=21.91V valid=1 current=0.0A soc=59.9% soh=100.0% faults=0 | P1 65.4%/0.0A/RUN | P2 63.0%/0.0A/RUN | P3 60.5%/0.0A/RUN | P4 58.7%/0.0A/RUN | P5 57.0%/0.0A/RUN | P6 54.9%/0.0A/RUN
+cycle=8 bus=19.34V valid=1 current=0.0A soc=59.9% soh=100.0% faults=0 | P1 65.4%/0.0A/RUN | P2 63.0%/0.0A/RUN | P3 60.5%/0.0A/RUN | P4 58.7%/0.0A/RUN | P5 57.0%/0.0A/RUN | P6 54.9%/0.0A/RUN
+cycle=9 bus=17.07V valid=1 current=0.0A soc=60.0% soh=100.0% faults=0 | P1 65.4%/0.0A/RUN | P2 63.0%/0.0A/RUN | P3 60.5%/0.0A/RUN | P4 58.8%/0.0A/RUN | P5 57.0%/0.0A/RUN | P6 54.9%/0.0A/RUN
+cycle=10 bus=15.06V valid=1 current=0.0A soc=60.0% soh=100.0% faults=0 | P1 65.4%/0.0A/RUN | P2 63.0%/0.0A/RUN | P3 60.5%/0.0A/RUN | P4 58.8%/0.0A/RUN | P5 57.0%/0.0A/RUN | P6 54.9%/0.0A/RUN
+cycle=11 bus=13.29V valid=1 current=0.0A soc=60.0% soh=100.0% faults=0 | P1 65.4%/0.0A/RUN | P2 63.0%/0.0A/RUN | P3 60.5%/0.0A/RUN | P4 58.8%/0.0A/RUN | P5 57.0%/0.0A/RUN | P6 54.9%/0.0A/RUN
+cycle=12 bus=11.73V valid=1 current=0.0A soc=60.0% soh=100.0% faults=0 | P1 65.4%/0.0A/RUN | P2 63.0%/0.0A/RUN | P3 60.5%/0.0A/RUN | P4 58.8%/0.0A/RUN | P5 57.0%/0.0A/RUN | P6 54.9%/0.0A/RUN
+16:56:21.285 INFO  Pack 1: Leistungsstufe PRECHARGE
+Pack 1: Leistungsstufe PRECHARGE
+cycle=13 bus=10.35V valid=1 current=0.0A soc=60.0% soh=100.0% faults=0 | P1 65.4%/0.0A/RUN | P2 63.0%/0.0A/RUN | P3 60.5%/0.0A/RUN | P4 58.8%/0.0A/RUN | P5 57.0%/0.0A/RUN | P6 54.9%/0.0A/RUN
+16:56:21.535 INFO  Pack 2: Leistungsstufe PRECHARGE
+Pack 2: Leistungsstufe PRECHARGE
+cycle=14 bus=38.00V valid=1 current=-0.3A soc=59.9% soh=100.0% faults=0 | P1 65.4%/-0.3A/RUN | P2 63.0%/0.0A/RUN | P3 60.5%/0.0A/RUN | P4 58.8%/0.0A/RUN | P5 57.0%/0.0A/RUN | P6 54.9%/0.0A/RUN
+16:56:21.785 INFO  Pack 3: Leistungsstufe PRECHARGE
+Pack 3: Leistungsstufe PRECHARGE
+cycle=15 bus=47.50V valid=1 current=-0.2A soc=59.9% soh=100.0% faults=0 | P1 65.4%/-0.1A/RUN | P2 63.0%/-0.1A/RUN | P3 60.5%/0.0A/RUN | P4 58.8%/0.0A/RUN | P5 57.0%/0.0A/RUN | P6 54.9%/0.0A/RUN
+16:56:22.035 INFO  Pack 4: Leistungsstufe PRECHARGE
+Pack 4: Leistungsstufe PRECHARGE
+cycle=16 bus=50.75V valid=1 current=-0.1A soc=59.9% soh=100.0% faults=0 | P1 65.4%/-0.0A/RUN | P2 63.0%/-0.0A/RUN | P3 60.5%/-0.0A/RUN | P4 58.8%/0.0A/RUN | P5 57.0%/0.0A/RUN | P6 54.9%/0.0A/RUN
+16:56:22.285 INFO  Pack 1: Leistungsstufe ON
+16:56:22.285 INFO  Pack 2: Leistungsstufe ON
+16:56:22.285 INFO  Pack 3: Leistungsstufe ON
+16:56:22.285 INFO  Pack 4: Leistungsstufe ON
+16:56:22.285 INFO  Pack 5: Leistungsstufe ON
+Pack 1: Leistungsstufe ON
+Pack 2: Leistungsstufe ON
+Pack 3: Leistungsstufe ON
+Pack 4: Leistungsstufe ON
+Pack 5: Leistungsstufe ON
+cycle=17 bus=51.84V valid=1 current=-0.1A soc=59.9% soh=100.0% faults=0 | P1 65.4%/-0.0A/RUN | P2 63.0%/-0.0A/RUN | P3 60.5%/-0.0A/RUN | P4 58.7%/-0.0A/RUN | P5 57.0%/0.0A/RUN | P6 54.9%/0.0A/RUN
+16:56:22.535 INFO  Pack 6: Leistungsstufe ON
+Pack 6: Leistungsstufe ON
+cycle=18 bus=52.35V valid=1 current=-25.0A soc=59.9% soh=100.0% faults=0 | P1 65.4%/-5.0A/RUN | P2 63.0%/-5.0A/RUN | P3 60.5%/-5.0A/RUN | P4 58.7%/-5.0A/RUN | P5 57.0%/-5.0A/RUN | P6 54.9%/0.0A/RUN
+cycle=19 bus=52.35V valid=1 current=-25.0A soc=60.0% soh=100.0% faults=0 | P1 65.4%/-4.2A/RUN | P2 63.1%/-4.2A/RUN | P3 60.5%/-4.2A/RUN | P4 58.8%/-4.2A/RUN | P5 57.0%/-4.2A/RUN | P6 54.9%/-4.2A/RUN
+cycle=20 bus=52.35V valid=1 current=-25.0A soc=60.0% soh=100.0% faults=0 | P1 65.4%/-4.2A/RUN | P2 63.1%/-4.2A/RUN | P3 60.5%/-4.2A/RUN | P4 58.8%/-4.2A/RUN | P5 57.0%/-4.2A/RUN | P6 54.9%/-4.2A/RUN
+cycle=21 bus=52.35V valid=1 current=-25.0A soc=60.0% soh=100.0% faults=0 | P1 65.4%/-4.2A/RUN | P2 63.1%/-4.2A/RUN | P3 60.5%/-4.2A/RUN | P4 58.8%/-4.2A/RUN | P5 57.0%/-4.2A/RUN | P6 54.9%/-4.2A/RUN
+cycle=22 bus=52.35V valid=1 current=-25.0A soc=60.0% soh=100.0% faults=0 | P1 65.5%/-4.2A/RUN | P2 63.1%/-4.2A/RUN | P3 60.6%/-4.2A/RUN | P4 58.8%/-4.2A/RUN | P5 57.1%/-4.2A/RUN | P6 54.9%/-4.2A/RUN
+cycle=23 bus=52.35V valid=1 current=-25.0A soc=60.0% soh=100.0% faults=0 | P1 65.5%/-4.2A/RUN | P2 63.1%/-4.2A/RUN | P3 60.6%/-4.2A/RUN | P4 58.8%/-4.2A/RUN | P5 57.1%/-4.2A/RUN | P6 54.9%/-4.2A/RUN
+cycle=24 bus=52.35V valid=1 current=-25.0A soc=60.0% soh=100.0% faults=0 | P1 65.5%/-4.2A/RUN | P2 63.1%/-4.2A/RUN | P3 60.6%/-4.2A/RUN | P4 58.8%/-4.2A/RUN | P5 57.1%/-4.2A/RUN | P6 54.9%/-4.2A/RUN
+cycle=25 bus=52.35V valid=1 current=-25.0A soc=60.0% soh=100.0% faults=0 | P1 65.5%/-4.2A/RUN | P2 63.1%/-4.2A/RUN | P3 60.6%/-4.2A/RUN | P4 58.8%/-4.2A/RUN | P5 57.1%/-4.2A/RUN | P6 55.0%/-4.2A/RUN
+cycle=26 bus=52.35V valid=1 current=-25.0A soc=60.0% soh=100.0% faults=0 | P1 65.5%/-4.2A/RUN | P2 63.1%/-4.2A/RUN | P3 60.6%/-4.2A/RUN | P4 58.8%/-4.2A/RUN | P5 57.1%/-4.2A/RUN | P6 55.0%/-4.2A/RUN
+cycle=27 bus=52.35V valid=1 current=-25.0A soc=60.0% soh=100.0% faults=0 | P1 65.5%/-4.2A/RUN | P2 63.1%/-4.2A/RUN | P3 60.6%/-4.2A/RUN | P4 58.8%/-4.2A/RUN | P5 57.1%/-4.2A/RUN | P6 55.0%/-4.2A/RUN
+cycle=28 bus=52.35V valid=1 current=-25.0A soc=60.0% soh=100.0% faults=0 | P1 65.5%/-4.2A/RUN | P2 63.1%/-4.2A/RUN | P3 60.6%/-4.2A/RUN | P4 58.8%/-4.2A/RUN | P5 57.1%/-4.2A/RUN | P6 55.0%/-4.2A/RUN
+cycle=29 bus=52.35V valid=1 current=-25.0A soc=60.0% soh=100.0% faults=0 | P1 65.5%/-4.2A/RUN | P2 63.2%/-4.2A/RUN | P3 60.6%/-4.2A/RUN | P4 58.8%/-4.2A/RUN | P5 57.1%/-4.2A/RUN | P6 55.0%/-4.2A/RUN
+cycle=30 bus=52.35V valid=1 current=-25.0A soc=60.0% soh=100.0% faults=0 | P1 65.5%/-4.2A/RUN | P2 63.2%/-4.2A/RUN | P3 60.6%/-4.2A/RUN | P4 58.8%/-4.2A/RUN | P5 57.1%/-4.2A/RUN | P6 55.0%/-4.2A/RUN
+cycle=31 bus=52.35V valid=1 current=-25.0A soc=60.1% soh=100.0% faults=0 | P1 65.6%/-4.2A/RUN | P2 63.2%/-4.2A/RUN | P3 60.6%/-4.2A/RUN | P4 58.8%/-4.2A/RUN | P5 57.1%/-4.2A/RUN | P6 55.0%/-4.2A/RUN
+cycle=32 bus=52.35V valid=1 current=-25.0A soc=60.1% soh=100.0% faults=0 | P1 65.6%/-4.2A/RUN | P2 63.2%/-4.2A/RUN | P3 60.7%/-4.2A/RUN | P4 58.8%/-4.2A/RUN | P5 57.1%/-4.2A/RUN | P6 55.0%/-4.2A/RUN
+cycle=33 bus=52.35V valid=1 current=-25.0A soc=60.1% soh=100.0% faults=0 | P1 65.6%/-4.2A/RUN | P2 63.2%/-4.2A/RUN | P3 60.7%/-4.2A/RUN | P4 58.9%/-4.2A/RUN | P5 57.1%/-4.2A/RUN | P6 55.0%/-4.2A/RUN
+cycle=34 bus=52.35V valid=1 current=-25.0A soc=60.1% soh=100.0% faults=0 | P1 65.6%/-4.2A/RUN | P2 63.2%/-4.2A/RUN | P3 60.7%/-4.2A/RUN | P4 58.9%/-4.2A/RUN | P5 57.1%/-4.2A/RUN | P6 55.0%/-4.2A/RUN
+cycle=35 bus=52.35V valid=1 current=-25.0A soc=60.1% soh=100.0% faults=0 | P1 65.6%/-4.2A/RUN | P2 63.2%/-4.2A/RUN | P3 60.7%/-4.2A/RUN | P4 58.9%/-4.2A/RUN | P5 57.1%/-4.2A/RUN | P6 55.0%/-4.2A/RUN
+cycle=36 bus=52.35V valid=1 current=-25.0A soc=60.1% soh=100.0% faults=0 | P1 65.6%/-4.2A/RUN | P2 63.2%/-4.2A/RUN | P3 60.7%/-4.2A/RUN | P4 58.9%/-4.2A/RUN | P5 57.1%/-4.2A/RUN | P6 55.0%/-4.2A/RUN
+cycle=37 bus=52.35V valid=1 current=-25.0A soc=60.1% soh=100.0% faults=0 | P1 65.6%/-4.2A/RUN | P2 63.3%/-4.2A/RUN | P3 60.7%/-4.2A/RUN | P4 58.9%/-4.2A/RUN | P5 57.1%/-4.2A/RUN | P6 55.0%/-4.2A/RUN
+cycle=38 bus=52.35V valid=1 current=-25.0A soc=60.1% soh=100.0% faults=0 | P1 65.6%/-4.2A/RUN | P2 63.3%/-4.2A/RUN | P3 60.7%/-4.2A/RUN | P4 58.9%/-4.2A/RUN | P5 57.2%/-4.2A/RUN | P6 55.0%/-4.2A/RUN
+cycle=39 bus=52.35V valid=1 current=-25.0A soc=60.1% soh=100.0% faults=0 | P1 65.7%/-4.2A/RUN | P2 63.3%/-4.2A/RUN | P3 60.7%/-4.2A/RUN | P4 58.9%/-4.2A/RUN | P5 57.2%/-4.2A/RUN | P6 55.0%/-4.2A/RUN
+cycle=40 bus=52.35V valid=1 current=-25.0A soc=60.1% soh=100.0% faults=0 | P1 65.7%/-4.2A/RUN | P2 63.3%/-4.2A/RUN | P3 60.8%/-4.2A/RUN | P4 58.9%/-4.2A/RUN | P5 57.2%/-4.2A/RUN | P6 55.1%/-4.2A/RUN
+cycle=41 bus=52.35V valid=1 current=-25.0A soc=60.2% soh=100.0% faults=0 | P1 65.7%/-4.2A/RUN | P2 63.3%/-4.2A/RUN | P3 60.8%/-4.2A/RUN | P4 58.9%/-4.2A/RUN | P5 57.2%/-4.2A/RUN | P6 55.1%/-4.2A/RUN
+cycle=42 bus=52.35V valid=1 current=-25.0A soc=60.2% soh=100.0% faults=0 | P1 65.7%/-4.2A/RUN | P2 63.3%/-4.2A/RUN | P3 60.8%/-4.2A/RUN | P4 59.0%/-4.2A/RUN | P5 57.2%/-4.2A/RUN | P6 55.1%/-4.2A/RUN
+cycle=43 bus=52.35V valid=1 current=-25.0A soc=60.2% soh=100.0% faults=0 | P1 65.7%/-4.2A/RUN | P2 63.3%/-4.2A/RUN | P3 60.8%/-4.2A/RUN | P4 59.0%/-4.2A/RUN | P5 57.2%/-4.2A/RUN | P6 55.1%/-4.2A/RUN
+cycle=44 bus=52.35V valid=1 current=-25.0A soc=60.2% soh=100.0% faults=0 | P1 65.7%/-4.2A/RUN | P2 63.3%/-4.2A/RUN | P3 60.8%/-4.2A/RUN | P4 59.0%/-4.2A/RUN | P5 57.2%/-4.2A/RUN | P6 55.1%/-4.2A/RUN
+cycle=45 bus=52.35V valid=1 current=-25.0A soc=60.2% soh=100.0% faults=0 | P1 65.7%/-4.2A/RUN | P2 63.4%/-4.2A/RUN | P3 60.8%/-4.2A/RUN | P4 59.0%/-4.2A/RUN | P5 57.2%/-4.2A/RUN | P6 55.1%/-4.2A/RUN
+cycle=46 bus=52.35V valid=1 current=-25.0A soc=60.2% soh=100.0% faults=0 | P1 65.7%/-4.2A/RUN | P2 63.4%/-4.2A/RUN | P3 60.8%/-4.2A/RUN | P4 59.0%/-4.2A/RUN | P5 57.2%/-4.2A/RUN | P6 55.1%/-4.2A/RUN
+cycle=47 bus=52.35V valid=1 current=-25.0A soc=60.2% soh=100.0% faults=0 | P1 65.8%/-4.2A/RUN | P2 63.4%/-4.2A/RUN | P3 60.8%/-4.2A/RUN | P4 59.0%/-4.2A/RUN | P5 57.2%/-4.2A/RUN | P6 55.1%/-4.2A/RUN
+cycle=48 bus=52.35V valid=1 current=-25.0A soc=60.2% soh=100.0% faults=0 | P1 65.8%/-4.2A/RUN | P2 63.4%/-4.2A/RUN | P3 60.9%/-4.2A/RUN | P4 59.0%/-4.2A/RUN | P5 57.2%/-4.2A/RUN | P6 55.1%/-4.2A/RUN
+cycle=49 bus=52.35V valid=1 current=-25.0A soc=60.3% soh=100.0% faults=0 | P1 65.8%/-4.2A/RUN | P2 63.4%/-4.2A/RUN | P3 60.9%/-4.2A/RUN | P4 59.0%/-4.2A/RUN | P5 57.3%/-4.2A/RUN | P6 55.1%/-4.2A/RUN
+cycle=50 bus=52.35V valid=1 current=-25.0A soc=60.3% soh=100.0% faults=0 | P1 65.8%/-4.2A/RUN | P2 63.4%/-4.2A/RUN | P3 60.9%/-4.2A/RUN | P4 59.1%/-4.2A/RUN | P5 57.3%/-4.2A/RUN | P6 55.2%/-4.2A/RUN
+cycle=51 bus=52.35V valid=1 current=-25.0A soc=60.3% soh=100.0% faults=0 | P1 65.8%/-4.2A/RUN | P2 63.4%/-4.2A/RUN | P3 60.9%/-4.2A/RUN | P4 59.1%/-4.2A/RUN | P5 57.3%/-4.2A/RUN | P6 55.2%/-4.2A/RUN
+cycle=52 bus=52.35V valid=1 current=-25.0A soc=60.3% soh=100.0% faults=0 | P1 65.8%/-4.2A/RUN | P2 63.5%/-4.2A/RUN | P3 60.9%/-4.2A/RUN | P4 59.1%/-4.2A/RUN | P5 57.3%/-4.2A/RUN | P6 55.2%/-4.2A/RUN
+cycle=53 bus=52.35V valid=1 current=-25.0A soc=60.3% soh=100.0% faults=0 | P1 65.8%/-4.2A/RUN | P2 63.5%/-4.2A/RUN | P3 60.9%/-4.2A/RUN | P4 59.1%/-4.2A/RUN | P5 57.3%/-4.2A/RUN | P6 55.2%/-4.2A/RUN
+cycle=54 bus=52.35V valid=1 current=-25.0A soc=60.3% soh=100.0% faults=0 | P1 65.9%/-4.2A/RUN | P2 63.5%/-4.2A/RUN | P3 60.9%/-4.2A/RUN | P4 59.1%/-4.2A/RUN | P5 57.3%/-4.2A/RUN | P6 55.2%/-4.2A/RUN
+cycle=55 bus=52.35V valid=1 current=-25.0A soc=60.3% soh=100.0% faults=0 | P1 65.9%/-4.2A/RUN | P2 63.5%/-4.2A/RUN | P3 61.0%/-4.2A/RUN | P4 59.1%/-4.2A/RUN | P5 57.3%/-4.2A/RUN | P6 55.2%/-4.2A/RUN
+16:56:32.032 ERR   bmsd meldet alive=0 (beendet oder startet)
+16:56:32.032 INFO  Pack 1: AFE-Zustand DISABLED
+16:56:32.032 INFO  Pack 1: Leistungsstufe OFF
+16:56:32.032 INFO  Pack 2: AFE-Zustand DISABLED
+16:56:32.032 INFO  Pack 2: Leistungsstufe OFF
+16:56:32.032 INFO  Pack 3: AFE-Zustand DISABLED
+16:56:32.032 INFO  Pack 3: Leistungsstufe OFF
+16:56:32.032 INFO  Pack 4: AFE-Zustand DISABLED
+16:56:32.032 INFO  Pack 4: Leistungsstufe OFF
+16:56:32.032 INFO  Pack 5: AFE-Zustand DISABLED
+16:56:32.032 INFO  Pack 5: Leistungsstufe OFF
+16:56:32.032 INFO  Pack 6: AFE-Zustand DISABLED
+16:56:32.032 INFO  Pack 6: Leistungsstufe OFF
+bmsd meldet alive=0 (beendet oder startet)
+Pack 1: AFE-Zustand DISABLED
+Pack 1: Leistungsstufe OFF
+Pack 2: AFE-Zustand DISABLED
+Pack 2: Leistungsstufe OFF
+Pack 3: AFE-Zustand DISABLED
+Pack 3: Leistungsstufe OFF
+Pack 4: AFE-Zustand DISABLED
+Pack 4: Leistungsstufe OFF
+Pack 5: AFE-Zustand DISABLED
+Pack 5: Leistungsstufe OFF
+Pack 6: AFE-Zustand DISABLED
+Pack 6: Leistungsstufe OFF
+cycle=55 bus=52.35V valid=1 current=-25.0A soc=60.3% soh=100.0% faults=0 | P1 65.9%/-4.2A/DISABLED | P2 63.5%/-4.2A/DISABLED | P3 61.0%/-4.2A/DISABLED | P4 59.1%/-4.2A/DISABLED | P5 57.3%/-4.2A/DISABLED | P6 55.2%/-4.2A/DISABLED
+cycle=55 bus=52.35V valid=1 current=-25.0A soc=60.3% soh=100.0% faults=0 | P1 65.9%/-4.2A/DISABLED | P2 63.5%/-4.2A/DISABLED | P3 61.0%/-4.2A/DISABLED | P4 59.1%/-4.2A/DISABLED | P5 57.3%/-4.2A/DISABLED | P6 55.2%/-4.2A/DISABLED

@@ -1,0 +1,12 @@
+/home/hannes/Projekte/pv_batterysystem/build/host/bmsconfigbuilder/src/main.o: \
+ src/main.c \
+ /home/hannes/Projekte/pv_batterysystem/core/include/bms/config.h \
+ /home/hannes/Projekte/pv_batterysystem/core/include/bms/common.h \
+ /home/hannes/Projekte/pv_batterysystem/core/include/bms/model.h \
+ /home/hannes/Projekte/pv_batterysystem/core/include/bms/util.h \
+ src/config_json.h
+/home/hannes/Projekte/pv_batterysystem/core/include/bms/config.h:
+/home/hannes/Projekte/pv_batterysystem/core/include/bms/common.h:
+/home/hannes/Projekte/pv_batterysystem/core/include/bms/model.h:
+/home/hannes/Projekte/pv_batterysystem/core/include/bms/util.h:
+src/config_json.h:

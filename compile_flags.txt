@@ -1,0 +1,5 @@
+-std=c11
+-D_GNU_SOURCE
+-DBMS_WITH_GPIO=0
+-Icore/include
+-Itests/include

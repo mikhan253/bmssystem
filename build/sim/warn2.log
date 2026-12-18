@@ -1,0 +1,72 @@
+20:41:56.176 WARN  SCHED_FIFO-Prioritaet 20 nicht gesetzt: Operation not permitted
+20:41:56.177 INFO  Simulation aktiv (6 Packs, Mittellast 850.0 A, Profil aus)
+20:41:56.177 INFO  bmsd bereit: 6 Packs, Zyklus 125 ms, ShMem /bmsd_warn2
+20:41:56.302 INFO  Pack 1: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:41:56.302 INFO  Pack 1: AFE PROBE -> CONFIGURE
+20:41:56.302 INFO  Pack 2: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:41:56.302 INFO  Pack 2: AFE PROBE -> CONFIGURE
+20:41:56.302 INFO  Pack 3: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:41:56.302 INFO  Pack 3: AFE PROBE -> CONFIGURE
+20:41:56.302 INFO  Pack 4: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:41:56.302 INFO  Pack 4: AFE PROBE -> CONFIGURE
+20:41:56.302 INFO  Pack 5: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:41:56.302 INFO  Pack 5: AFE PROBE -> CONFIGURE
+20:41:56.302 INFO  Pack 6: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:41:56.302 INFO  Pack 6: AFE PROBE -> CONFIGURE
+20:41:56.427 INFO  Pack 1: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:41:56.427 INFO  Pack 2: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:41:56.427 INFO  Pack 3: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:41:56.427 INFO  Pack 4: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:41:56.427 INFO  Pack 5: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:41:56.427 INFO  Pack 6: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:41:57.302 INFO  Pack 1: Diagnose erfolgreich
+20:41:57.302 INFO  Pack 1: AFE DIAGNOSE -> RUN
+20:41:57.302 INFO  Pack 2: Diagnose erfolgreich
+20:41:57.302 INFO  Pack 2: AFE DIAGNOSE -> RUN
+20:41:57.302 INFO  Pack 3: Diagnose erfolgreich
+20:41:57.302 INFO  Pack 3: AFE DIAGNOSE -> RUN
+20:41:57.302 INFO  Pack 4: Diagnose erfolgreich
+20:41:57.302 INFO  Pack 4: AFE DIAGNOSE -> RUN
+20:41:57.302 INFO  Pack 5: Diagnose erfolgreich
+20:41:57.303 INFO  Pack 5: AFE DIAGNOSE -> RUN
+20:41:57.303 INFO  Pack 6: Diagnose erfolgreich
+20:41:57.303 INFO  Pack 6: AFE DIAGNOSE -> RUN
+20:42:00.302 INFO  Pack 1: Freigabe laden=1 entladen=0
+20:42:00.302 INFO  Pack 1: Leistungsstufe PRECHARGE
+20:42:00.427 INFO  Pack 2: Freigabe laden=1 entladen=0
+20:42:00.427 INFO  Pack 2: Leistungsstufe PRECHARGE
+20:42:00.552 INFO  Pack 3: Freigabe laden=1 entladen=0
+20:42:00.552 INFO  Pack 3: Leistungsstufe PRECHARGE
+20:42:00.678 INFO  Pack 4: Freigabe laden=1 entladen=0
+20:42:00.678 INFO  Pack 4: Leistungsstufe PRECHARGE
+20:42:00.802 INFO  Pack 5: Freigabe laden=1 entladen=0
+20:42:00.802 INFO  Pack 5: Leistungsstufe PRECHARGE
+20:42:00.928 INFO  Pack 6: Freigabe laden=1 entladen=0
+20:42:00.928 INFO  Pack 6: Leistungsstufe PRECHARGE
+20:42:01.052 INFO  Pack 1: Freigabe laden=1 entladen=1
+20:42:01.178 INFO  Pack 2: Freigabe laden=1 entladen=1
+20:42:01.302 INFO  Pack 1: Leistungsstufe ON
+20:42:01.302 INFO  Pack 2: Leistungsstufe ON
+20:42:01.302 INFO  Pack 3: Freigabe laden=1 entladen=1
+20:42:01.302 INFO  Pack 3: Leistungsstufe ON
+20:42:01.302 INFO  Pack 4: Leistungsstufe ON
+20:42:01.302 INFO  Pack 5: Leistungsstufe ON
+20:42:01.302 INFO  Pack 6: Leistungsstufe ON
+20:42:01.428 INFO  Pack 4: Freigabe laden=1 entladen=1
+20:42:01.552 WARN  Pack 1: aktiver Fehler SW_OC_DISCHARGE
+20:42:01.552 INFO  Pack 1: Leistungsstufe FAULT
+20:42:01.552 WARN  Pack 2: aktiver Fehler SW_OC_DISCHARGE
+20:42:01.553 INFO  Pack 2: Leistungsstufe FAULT
+20:42:01.553 WARN  Pack 3: aktiver Fehler SW_OC_DISCHARGE
+20:42:01.553 INFO  Pack 3: Leistungsstufe FAULT
+20:42:01.553 INFO  Pack 5: Freigabe laden=1 entladen=1
+20:42:01.677 WARN  Pack 4: aktiver Fehler SW_OC_DISCHARGE
+20:42:01.678 INFO  Pack 4: Leistungsstufe FAULT
+20:42:01.678 INFO  Pack 6: Freigabe laden=1 entladen=1
+20:42:01.803 WARN  Pack 5: aktiver Fehler SW_OC_DISCHARGE
+20:42:01.803 INFO  Pack 5: Leistungsstufe FAULT
+20:42:01.928 WARN  Pack 6: aktiver Fehler SW_OC_DISCHARGE
+20:42:01.928 INFO  Pack 6: Leistungsstufe FAULT
+20:42:02.691 INFO  Signal 15: fahre herunter
+20:42:02.691 INFO  bmsd wird beendet
+20:42:02.714 INFO  Persistente Zustände gespeichert

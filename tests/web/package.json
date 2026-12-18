@@ -1,0 +1,13 @@
+{
+  "name": "bms-webui-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Headless-Tests für das bmswebd-Frontend (Web-Dashboard)",
+  "type": "module",
+  "scripts": {
+    "test": "node --test ui.test.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0"
+  }
+}

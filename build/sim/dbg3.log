@@ -1,0 +1,73 @@
+20:43:31.296 WARN  SCHED_FIFO-Prioritaet 20 nicht gesetzt: Operation not permitted
+20:43:31.296 INFO  Simulation aktiv (6 Packs, Mittellast 700.0 A, Profil aus)
+20:43:31.296 INFO  bmsd bereit: 6 Packs, Zyklus 125 ms, ShMem /bmsd_dbg3
+20:43:31.421 INFO  Pack 1: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:43:31.422 INFO  Pack 1: AFE PROBE -> CONFIGURE
+20:43:31.422 INFO  Pack 2: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:43:31.422 INFO  Pack 2: AFE PROBE -> CONFIGURE
+20:43:31.422 INFO  Pack 3: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:43:31.422 INFO  Pack 3: AFE PROBE -> CONFIGURE
+20:43:31.422 INFO  Pack 4: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:43:31.422 INFO  Pack 4: AFE PROBE -> CONFIGURE
+20:43:31.422 INFO  Pack 5: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:43:31.422 INFO  Pack 5: AFE PROBE -> CONFIGURE
+20:43:31.422 INFO  Pack 6: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:43:31.422 INFO  Pack 6: AFE PROBE -> CONFIGURE
+20:43:31.547 INFO  Pack 1: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:43:31.547 INFO  Pack 2: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:43:31.547 INFO  Pack 3: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:43:31.547 INFO  Pack 4: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:43:31.547 INFO  Pack 5: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:43:31.547 INFO  Pack 6: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:43:32.422 INFO  Pack 1: Diagnose erfolgreich
+20:43:32.422 INFO  Pack 1: AFE DIAGNOSE -> RUN
+20:43:32.422 INFO  Pack 2: Diagnose erfolgreich
+20:43:32.422 INFO  Pack 2: AFE DIAGNOSE -> RUN
+20:43:32.422 INFO  Pack 3: Diagnose erfolgreich
+20:43:32.422 INFO  Pack 3: AFE DIAGNOSE -> RUN
+20:43:32.422 INFO  Pack 4: Diagnose erfolgreich
+20:43:32.422 INFO  Pack 4: AFE DIAGNOSE -> RUN
+20:43:32.422 INFO  Pack 5: Diagnose erfolgreich
+20:43:32.422 INFO  Pack 5: AFE DIAGNOSE -> RUN
+20:43:32.422 INFO  Pack 6: Diagnose erfolgreich
+20:43:32.422 INFO  Pack 6: AFE DIAGNOSE -> RUN
+20:43:35.421 INFO  Pack 1: Freigabe laden=1 entladen=0
+20:43:35.422 INFO  Pack 1: Leistungsstufe PRECHARGE
+20:43:35.546 INFO  Pack 2: Freigabe laden=1 entladen=0
+20:43:35.547 INFO  Pack 2: Leistungsstufe PRECHARGE
+20:43:35.672 INFO  Pack 3: Freigabe laden=1 entladen=0
+20:43:35.672 INFO  Pack 3: Leistungsstufe PRECHARGE
+20:43:35.796 INFO  Pack 4: Freigabe laden=1 entladen=0
+20:43:35.796 INFO  Pack 4: Leistungsstufe PRECHARGE
+20:43:35.921 INFO  Pack 5: Freigabe laden=1 entladen=0
+20:43:35.921 INFO  Pack 5: Leistungsstufe PRECHARGE
+20:43:36.046 INFO  Pack 6: Freigabe laden=1 entladen=0
+20:43:36.046 INFO  Pack 6: Leistungsstufe PRECHARGE
+20:43:36.171 INFO  Pack 1: Freigabe laden=1 entladen=1
+20:43:36.297 INFO  Pack 2: Freigabe laden=1 entladen=1
+20:43:36.421 INFO  Pack 1: Leistungsstufe ON
+20:43:36.421 INFO  Pack 2: Leistungsstufe ON
+20:43:36.421 INFO  Pack 3: Freigabe laden=1 entladen=1
+20:43:36.421 INFO  Pack 3: Leistungsstufe ON
+20:43:36.421 INFO  Pack 4: Leistungsstufe ON
+20:43:36.421 INFO  Pack 5: Leistungsstufe ON
+20:43:36.421 INFO  Pack 6: Leistungsstufe ON
+20:43:36.546 INFO  Pack 4: Freigabe laden=1 entladen=1
+20:43:36.671 WARN  Pack 1: aktiver Fehler SW_OC_DISCHARGE
+20:43:36.671 INFO  Pack 1: Leistungsstufe FAULT
+20:43:36.671 WARN  Pack 2: aktiver Fehler SW_OC_DISCHARGE
+20:43:36.671 INFO  Pack 2: Leistungsstufe FAULT
+20:43:36.671 WARN  Pack 3: aktiver Fehler SW_OC_DISCHARGE
+20:43:36.671 INFO  Pack 3: Leistungsstufe FAULT
+20:43:36.671 INFO  Pack 5: Freigabe laden=1 entladen=1
+20:43:36.796 WARN  Pack 4: aktiver Fehler SW_OC_DISCHARGE
+20:43:36.796 INFO  Pack 4: Leistungsstufe FAULT
+20:43:36.797 INFO  Pack 6: Freigabe laden=1 entladen=1
+20:43:36.921 WARN  Pack 5: aktiver Fehler SW_OC_DISCHARGE
+20:43:36.922 INFO  Pack 5: Leistungsstufe FAULT
+20:43:37.046 WARN  Pack 6: aktiver Fehler SW_OC_DISCHARGE
+20:43:37.046 INFO  Pack 6: Leistungsstufe FAULT
+20:43:41.796 WARN  Busspannung ungueltig (-7) - Vorladung gesperrt
+20:43:42.532 INFO  Signal 15: fahre herunter
+20:43:42.532 INFO  bmsd wird beendet
+20:43:42.556 INFO  Persistente Zustände gespeichert

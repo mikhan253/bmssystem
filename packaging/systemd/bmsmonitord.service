@@ -1,0 +1,14 @@
+[Unit]
+Description=BMS Monitor and Data Distributor
+After=bmsd.service
+Requires=bmsd.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/bmsmonitord -c /etc/bmsd -S /run/bmsmonitord/monitor.sock
+Restart=on-failure
+RestartSec=2
+RuntimeDirectory=bmsmonitord
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,37 @@
+20:45:51.364 WARN  SCHED_FIFO-Prioritaet 20 nicht gesetzt: Operation not permitted
+20:45:51.366 INFO  Simulation aktiv (6 Packs, Mittellast 30.0 A, Profil an)
+20:45:51.366 INFO  bmsd bereit: 6 Packs, Zyklus 125 ms, ShMem /bmsd_sim2
+20:45:51.491 INFO  Pack 1: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:45:51.491 INFO  Pack 1: AFE PROBE -> CONFIGURE
+20:45:51.491 INFO  Pack 2: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:45:51.491 INFO  Pack 2: AFE PROBE -> CONFIGURE
+20:45:51.491 INFO  Pack 3: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:45:51.491 INFO  Pack 3: AFE PROBE -> CONFIGURE
+20:45:51.491 INFO  Pack 4: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:45:51.491 INFO  Pack 4: AFE PROBE -> CONFIGURE
+20:45:51.491 INFO  Pack 5: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:45:51.491 INFO  Pack 5: AFE PROBE -> CONFIGURE
+20:45:51.491 INFO  Pack 6: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:45:51.491 INFO  Pack 6: AFE PROBE -> CONFIGURE
+20:45:51.616 INFO  Pack 1: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:45:51.616 INFO  Pack 2: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:45:51.616 INFO  Pack 3: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:45:51.616 INFO  Pack 4: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:45:51.616 INFO  Pack 5: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:45:51.616 INFO  Pack 6: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:45:52.491 INFO  Pack 1: Diagnose erfolgreich
+20:45:52.491 INFO  Pack 1: AFE DIAGNOSE -> RUN
+20:45:52.491 INFO  Pack 2: Diagnose erfolgreich
+20:45:52.492 INFO  Pack 2: AFE DIAGNOSE -> RUN
+20:45:52.492 INFO  Pack 3: Diagnose erfolgreich
+20:45:52.492 INFO  Pack 3: AFE DIAGNOSE -> RUN
+20:45:52.492 INFO  Pack 4: Diagnose erfolgreich
+20:45:52.492 INFO  Pack 4: AFE DIAGNOSE -> RUN
+20:45:52.492 INFO  Pack 5: Diagnose erfolgreich
+20:45:52.492 INFO  Pack 5: AFE DIAGNOSE -> RUN
+20:45:52.492 INFO  Pack 6: Diagnose erfolgreich
+20:45:52.492 INFO  Pack 6: AFE DIAGNOSE -> RUN
+20:45:56.241 WARN  Busspannung ungueltig (-7) - Vorladung gesperrt
+20:45:59.375 INFO  Signal 15: fahre herunter
+20:45:59.375 INFO  bmsd wird beendet
+20:45:59.400 INFO  Persistente Zustände gespeichert

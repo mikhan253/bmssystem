@@ -1,0 +1,48 @@
+22:51:00.364 WARN  SCHED_FIFO-Prioritaet 20 nicht gesetzt: Operation not permitted
+22:51:00.365 INFO  Simulation aktiv (6 Packs, Mittellast 30.0 A, Profil an)
+22:51:00.365 WARN  Pack 1: Balancing ohne Spannungskorrektur (balancer_resistance_ohm oder Leitungen = 0)
+22:51:00.365 INFO  Pack 1: Zustand geladen (SOC 99.4%)
+22:51:00.365 WARN  Pack 2: Balancing ohne Spannungskorrektur (balancer_resistance_ohm oder Leitungen = 0)
+22:51:00.365 INFO  Pack 2: Zustand geladen (SOC 99.4%)
+22:51:00.365 WARN  Pack 3: Balancing ohne Spannungskorrektur (balancer_resistance_ohm oder Leitungen = 0)
+22:51:00.365 INFO  Pack 3: Zustand geladen (SOC 99.4%)
+22:51:00.365 WARN  Pack 4: Balancing ohne Spannungskorrektur (balancer_resistance_ohm oder Leitungen = 0)
+22:51:00.365 INFO  Pack 4: Zustand geladen (SOC 99.4%)
+22:51:00.365 WARN  Pack 5: Balancing ohne Spannungskorrektur (balancer_resistance_ohm oder Leitungen = 0)
+22:51:00.365 INFO  Pack 5: Zustand geladen (SOC 99.4%)
+22:51:00.365 WARN  Pack 6: Balancing ohne Spannungskorrektur (balancer_resistance_ohm oder Leitungen = 0)
+22:51:00.365 INFO  Pack 6: Zustand geladen (SOC 99.4%)
+22:51:00.365 INFO  bmsd bereit: 6 Packs, Zyklus 125 ms, ShMem /bmsd_sim2
+22:51:00.491 INFO  Pack 1: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+22:51:00.491 INFO  Pack 1: AFE PROBE -> CONFIGURE
+22:51:00.491 INFO  Pack 2: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+22:51:00.491 INFO  Pack 2: AFE PROBE -> CONFIGURE
+22:51:00.491 INFO  Pack 3: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+22:51:00.491 INFO  Pack 3: AFE PROBE -> CONFIGURE
+22:51:00.491 INFO  Pack 4: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+22:51:00.491 INFO  Pack 4: AFE PROBE -> CONFIGURE
+22:51:00.491 INFO  Pack 5: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+22:51:00.491 INFO  Pack 5: AFE PROBE -> CONFIGURE
+22:51:00.491 INFO  Pack 6: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+22:51:00.491 INFO  Pack 6: AFE PROBE -> CONFIGURE
+22:51:00.616 INFO  Pack 1: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+22:51:00.616 INFO  Pack 2: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+22:51:00.616 INFO  Pack 3: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+22:51:00.616 INFO  Pack 4: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+22:51:00.616 INFO  Pack 5: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+22:51:00.616 INFO  Pack 6: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+22:51:01.491 INFO  Pack 1: Diagnose erfolgreich
+22:51:01.491 INFO  Pack 1: AFE DIAGNOSE -> RUN
+22:51:01.491 INFO  Pack 2: Diagnose erfolgreich
+22:51:01.491 INFO  Pack 2: AFE DIAGNOSE -> RUN
+22:51:01.491 INFO  Pack 3: Diagnose erfolgreich
+22:51:01.491 INFO  Pack 3: AFE DIAGNOSE -> RUN
+22:51:01.491 INFO  Pack 4: Diagnose erfolgreich
+22:51:01.491 INFO  Pack 4: AFE DIAGNOSE -> RUN
+22:51:01.491 INFO  Pack 5: Diagnose erfolgreich
+22:51:01.491 INFO  Pack 5: AFE DIAGNOSE -> RUN
+22:51:01.491 INFO  Pack 6: Diagnose erfolgreich
+22:51:01.491 INFO  Pack 6: AFE DIAGNOSE -> RUN
+22:51:02.364 INFO  Signal 15: fahre herunter
+22:51:02.364 INFO  bmsd wird beendet
+22:51:02.394 INFO  Persistente Zustände gespeichert

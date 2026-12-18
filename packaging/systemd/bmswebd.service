@@ -1,0 +1,15 @@
+[Unit]
+Description=BMS Web Interface (CBOR API)
+After=bmsd.service
+Requires=bmsd.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/bmswebd -c /etc/bmsd -r /usr/share/bmswebd -p 8080
+Restart=on-failure
+RestartSec=2
+# Standardmäßig lauscht bmswebd auf allen Interfaces. Für ein lokales
+# Netz die Adresse explizit setzen, z.B. -b 192.168.10.10.
+
+[Install]
+WantedBy=multi-user.target

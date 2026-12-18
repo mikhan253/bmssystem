@@ -1,0 +1,60 @@
+20:44:20.969 WARN  SCHED_FIFO-Prioritaet 20 nicht gesetzt: Operation not permitted
+20:44:20.970 INFO  Simulation aktiv (6 Packs, Mittellast 230.0 A, Profil aus)
+20:44:20.970 INFO  bmsd bereit: 6 Packs, Zyklus 125 ms, ShMem /bmsd_dbg5
+20:44:21.095 INFO  Pack 1: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:44:21.096 INFO  Pack 1: AFE PROBE -> CONFIGURE
+20:44:21.096 INFO  Pack 2: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:44:21.096 INFO  Pack 2: AFE PROBE -> CONFIGURE
+20:44:21.096 INFO  Pack 3: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:44:21.096 INFO  Pack 3: AFE PROBE -> CONFIGURE
+20:44:21.096 INFO  Pack 4: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:44:21.096 INFO  Pack 4: AFE PROBE -> CONFIGURE
+20:44:21.096 INFO  Pack 5: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:44:21.096 INFO  Pack 5: AFE PROBE -> CONFIGURE
+20:44:21.096 INFO  Pack 6: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:44:21.096 INFO  Pack 6: AFE PROBE -> CONFIGURE
+20:44:21.221 INFO  Pack 1: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:44:21.221 INFO  Pack 2: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:44:21.221 INFO  Pack 3: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:44:21.221 INFO  Pack 4: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:44:21.221 INFO  Pack 5: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:44:21.221 INFO  Pack 6: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:44:22.095 INFO  Pack 1: Diagnose erfolgreich
+20:44:22.095 INFO  Pack 1: AFE DIAGNOSE -> RUN
+20:44:22.095 INFO  Pack 2: Diagnose erfolgreich
+20:44:22.095 INFO  Pack 2: AFE DIAGNOSE -> RUN
+20:44:22.095 INFO  Pack 3: Diagnose erfolgreich
+20:44:22.095 INFO  Pack 3: AFE DIAGNOSE -> RUN
+20:44:22.095 INFO  Pack 4: Diagnose erfolgreich
+20:44:22.095 INFO  Pack 4: AFE DIAGNOSE -> RUN
+20:44:22.095 INFO  Pack 5: Diagnose erfolgreich
+20:44:22.095 INFO  Pack 5: AFE DIAGNOSE -> RUN
+20:44:22.095 INFO  Pack 6: Diagnose erfolgreich
+20:44:22.095 INFO  Pack 6: AFE DIAGNOSE -> RUN
+20:44:25.095 INFO  Pack 1: Freigabe laden=1 entladen=0
+20:44:25.095 INFO  Pack 1: Leistungsstufe PRECHARGE
+20:44:25.220 INFO  Pack 2: Freigabe laden=1 entladen=0
+20:44:25.221 INFO  Pack 2: Leistungsstufe PRECHARGE
+20:44:25.345 INFO  Pack 3: Freigabe laden=1 entladen=0
+20:44:25.345 INFO  Pack 3: Leistungsstufe PRECHARGE
+20:44:25.470 INFO  Pack 4: Freigabe laden=1 entladen=0
+20:44:25.470 INFO  Pack 4: Leistungsstufe PRECHARGE
+20:44:25.595 INFO  Pack 5: Freigabe laden=1 entladen=0
+20:44:25.595 INFO  Pack 5: Leistungsstufe PRECHARGE
+20:44:25.720 INFO  Pack 6: Freigabe laden=1 entladen=0
+20:44:25.720 INFO  Pack 6: Leistungsstufe PRECHARGE
+20:44:25.845 INFO  Pack 1: Freigabe laden=1 entladen=1
+20:44:25.970 INFO  Pack 2: Freigabe laden=1 entladen=1
+20:44:26.095 INFO  Pack 1: Leistungsstufe ON
+20:44:26.095 INFO  Pack 2: Leistungsstufe ON
+20:44:26.095 INFO  Pack 3: Freigabe laden=1 entladen=1
+20:44:26.095 INFO  Pack 3: Leistungsstufe ON
+20:44:26.095 INFO  Pack 4: Leistungsstufe ON
+20:44:26.095 INFO  Pack 5: Leistungsstufe ON
+20:44:26.095 INFO  Pack 6: Leistungsstufe ON
+20:44:26.220 INFO  Pack 4: Freigabe laden=1 entladen=1
+20:44:26.345 INFO  Pack 5: Freigabe laden=1 entladen=1
+20:44:26.470 INFO  Pack 6: Freigabe laden=1 entladen=1
+20:44:27.524 INFO  Signal 15: fahre herunter
+20:44:27.524 INFO  bmsd wird beendet
+20:44:27.610 INFO  Persistente Zustände gespeichert

@@ -1,0 +1,78 @@
+20:47:04.744 WARN  SCHED_FIFO-Prioritaet 20 nicht gesetzt: Operation not permitted
+20:47:04.746 INFO  Simulation aktiv (6 Packs, Mittellast 700.0 A, Profil aus)
+20:47:04.746 INFO  bmsd bereit: 6 Packs, Zyklus 125 ms, ShMem /bmsd_dbg8
+20:47:04.871 INFO  Pack 1: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:47:04.871 INFO  Pack 1: AFE PROBE -> CONFIGURE
+20:47:04.871 INFO  Pack 2: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:47:04.871 INFO  Pack 2: AFE PROBE -> CONFIGURE
+20:47:04.871 INFO  Pack 3: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:47:04.871 INFO  Pack 3: AFE PROBE -> CONFIGURE
+20:47:04.872 INFO  Pack 4: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:47:04.872 INFO  Pack 4: AFE PROBE -> CONFIGURE
+20:47:04.872 INFO  Pack 5: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:47:04.872 INFO  Pack 5: AFE PROBE -> CONFIGURE
+20:47:04.872 INFO  Pack 6: PB7170 erkannt (TOP_STATUS=0x6000, PWR_STATE=3)
+20:47:04.872 INFO  Pack 6: AFE PROBE -> CONFIGURE
+20:47:04.996 INFO  Pack 1: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:47:04.996 INFO  Pack 2: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:47:04.996 INFO  Pack 3: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:47:04.996 INFO  Pack 4: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:47:04.996 INFO  Pack 5: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:47:04.996 INFO  Pack 6: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+20:47:05.871 INFO  Pack 1: Diagnose erfolgreich
+20:47:05.871 INFO  Pack 1: AFE DIAGNOSE -> RUN
+20:47:05.871 INFO  Pack 2: Diagnose erfolgreich
+20:47:05.871 INFO  Pack 2: AFE DIAGNOSE -> RUN
+20:47:05.871 INFO  Pack 3: Diagnose erfolgreich
+20:47:05.871 INFO  Pack 3: AFE DIAGNOSE -> RUN
+20:47:05.871 INFO  Pack 4: Diagnose erfolgreich
+20:47:05.871 INFO  Pack 4: AFE DIAGNOSE -> RUN
+20:47:05.871 INFO  Pack 5: Diagnose erfolgreich
+20:47:05.871 INFO  Pack 5: AFE DIAGNOSE -> RUN
+20:47:05.871 INFO  Pack 6: Diagnose erfolgreich
+20:47:05.871 INFO  Pack 6: AFE DIAGNOSE -> RUN
+20:47:08.871 INFO  Pack 1: Freigabe laden=1 entladen=0
+20:47:08.871 INFO  Pack 1: Leistungsstufe PRECHARGE
+20:47:08.996 INFO  Pack 2: Freigabe laden=1 entladen=0
+20:47:08.996 INFO  Pack 2: Leistungsstufe PRECHARGE
+20:47:09.121 INFO  Pack 3: Freigabe laden=1 entladen=0
+20:47:09.121 INFO  Pack 3: Leistungsstufe PRECHARGE
+20:47:09.246 INFO  Pack 4: Freigabe laden=1 entladen=0
+20:47:09.246 INFO  Pack 4: Leistungsstufe PRECHARGE
+20:47:09.371 INFO  Pack 5: Freigabe laden=1 entladen=0
+20:47:09.371 INFO  Pack 5: Leistungsstufe PRECHARGE
+20:47:09.496 INFO  Pack 6: Freigabe laden=1 entladen=0
+20:47:09.496 INFO  Pack 6: Leistungsstufe PRECHARGE
+20:47:09.621 INFO  Pack 1: Freigabe laden=1 entladen=1
+20:47:09.746 INFO  Pack 2: Freigabe laden=1 entladen=1
+20:47:09.871 INFO  Pack 1: Leistungsstufe ON
+20:47:09.871 INFO  Pack 2: Leistungsstufe ON
+20:47:09.871 INFO  Pack 3: Freigabe laden=1 entladen=1
+20:47:09.871 INFO  Pack 3: Leistungsstufe ON
+20:47:09.871 INFO  Pack 4: Leistungsstufe ON
+20:47:09.871 INFO  Pack 5: Leistungsstufe ON
+20:47:09.871 INFO  Pack 6: Leistungsstufe ON
+DBG OCDC I=-232.3 lim=-125.0 mos=3
+20:47:09.996 WARN  Pack 1: aktiver Fehler SW_OC_DISCHARGE
+20:47:09.996 INFO  Pack 1: Leistungsstufe FAULT
+DBG OCDC I=-235.6 lim=-125.0 mos=3
+20:47:09.996 WARN  Pack 2: aktiver Fehler SW_OC_DISCHARGE
+20:47:09.996 INFO  Pack 2: Leistungsstufe FAULT
+DBG OCDC I=-232.1 lim=-125.0 mos=3
+20:47:09.996 WARN  Pack 3: aktiver Fehler SW_OC_DISCHARGE
+20:47:09.996 INFO  Pack 3: Leistungsstufe FAULT
+20:47:09.996 INFO  Pack 4: Freigabe laden=1 entladen=1
+DBG OCDC I=-512.0 lim=-125.0 mos=3
+20:47:10.121 WARN  Pack 4: aktiver Fehler SW_OC_DISCHARGE
+20:47:10.121 INFO  Pack 4: Leistungsstufe FAULT
+20:47:10.121 INFO  Pack 5: Freigabe laden=1 entladen=1
+DBG OCDC I=-512.0 lim=-125.0 mos=3
+20:47:10.246 WARN  Pack 5: aktiver Fehler SW_OC_DISCHARGE
+20:47:10.246 INFO  Pack 5: Leistungsstufe FAULT
+20:47:10.246 INFO  Pack 6: Freigabe laden=1 entladen=1
+DBG OCDC I=-512.0 lim=-125.0 mos=3
+20:47:10.371 WARN  Pack 6: aktiver Fehler SW_OC_DISCHARGE
+20:47:10.371 INFO  Pack 6: Leistungsstufe FAULT
+20:47:11.255 INFO  Signal 15: fahre herunter
+20:47:11.255 INFO  bmsd wird beendet
+20:47:11.278 INFO  Persistente Zustände gespeichert

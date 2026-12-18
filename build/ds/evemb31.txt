@@ -1,0 +1,1802 @@
+                            -EVE Power CO., LTD Confidential Proprietary-
+
+Model                     Specification No.                                 Version
+              MB31                                PBRI-MB31-D06-01                         A
+
+
+
+                      Product Specification
+
+
+                                  Prismatic LFP Cell
+
+
+                                      Model: MB31
+                                              : MB31
+
+
+                     Product Design        Quality               Sales
+   Drafted by                                                                Approved by
+                      Checked by          Checked by           Checked by
+
+
+
+
+Customer Recipient
+
+
+Company Name                  :
+
+Approved by                   :
+
+Date                          :
+
+
+                                      Nov. 2023
+                                  EVE Power Co., Ltd.
+                                       -EVE Power CO., LTD Confidential Proprietary-
+
+  Model                             Specification No.                                                 Version
+                    MB31                                          PBRI-MB31-D06-01                                       A
+
+
+Customer Requirements
+
+Customers shall communicate and reach an agreement with EVE Power Co., Ltd. regarding special requirements beyond
+the product specifications. If certain applications and operation conditions are out of the description of this specification,
+EVE may design and manufacture products according to customer’s inputs.
+
+
+
+
+                         No.                        Special Requirements                      Standards
+
+
+                           1
+
+
+                           2
+
+
+                           3
+
+
+                           4
+
+
+                           5
+
+
+
+
+Customer Code                                        Signature                                Date
+
+
+
+
+                                                              i
+                         -EVE Power CO., LTD Confidential Proprietary-
+
+ Model                 Specification No.                                 Version
+                MB31                               PBRI-MB31-D06-01                        A
+
+
+Revision History
+
+Version     Date                                  Contents                         Checked By
+
+                                                  First issue                      Jingping Qin
+  A       2023.11.20
+
+
+
+
+                                             ii
+                                                 -EVE Power CO., LTD Confidential Proprietary-
+
+    Model                                    Specification No.                                                                                   Version
+                    MB31                                                                 PBRI-MB31-D06-01                                                                     A
+
+                                                                         Contents
+
+
+CUSTOMER REQUIREMENTS                             .................................................................................................................................. I
+REVISION HISTORY                    ............................................................................................................................................... II
+TERM DEFINITION                    .............................................................................................................................................. IV
+1    SCOPE OF APPLICATION                        .............................................................................................................................. - 1 -
+2    CELL SPECIFICATIONS                     .................................................................................................................................. - 1 -
+
+    2.1 Product Specifications                         ....................................................................................................................... - 1 -
+    2.2 Electrical Performance                      .......................................................................................................................... - 2 -
+    2.3 Charging Parameters                          ......................................................................................................................... - 3 -
+    2.4 Discharging Parameters                           ..................................................................................................................... - 4 -
+    2.5 Safety Performance                         ........................................................................................................................... - 5 -
+
+3    PRODUCT END-LIFE MANAGEMENT                                                  ............................................................................................. - 6 -
+4    APPLICATION CONDITIONS                           ......................................................................................................................... - 6 -
+5    SAFETY PRECAUTIONS                        .............................................................................................................................. - 13 -
+6    DISCLAIMER                .............................................................................................................................................. - 15 -
+7    RISK WARNING                   ......................................................................................................................................... - 16 -
+8    OTHERS       ............................................................................................................................................................ - 16 -
+9    CONTACT INFORMATION                           .......................................................................................................................... - 18 -
+APPENDIX 1: CELL DRAWING OF MB31                           1     MB31                      .................................................................................. - 19 -
+APPENDIX 2: TEST CONDITIONS AND METHODS                                  2                                 .................................................................. - 20 -
+
+
+
+
+                                                                                   iii
+                                             -EVE Power CO., LTD Confidential Proprietary-
+
+  Model                                    Specification No.                                       Version
+                          MB31                                       PBRI-MB31-D06-01                              A
+
+Term Definition
+
+Product           :
+    Refers to the MB31 rechargeable lithium-ion cell with prismatic aluminum shell manufactured by EVE Power Co.,
+    Ltd. (hereinafter referred to as EVE) in this specification.
+                                                                            EVE       MB31
+Customer              :
+    Refers to the buyer in the product sales contract signed with EVE.
+             EVE
+Environment temperature                       :
+    The ambient temperature where the cell is located.
+
+
+Cell temperature                       :
+    The temperature measured by temperature sensor installed at the center of cell surface. The selection of temperature
+    sensor and measuring line shall be jointly agreed by EVE and the customer.
+                                                                                                           EVE
+
+
+Fresh cell                 :
+    Refers to the cell within 7 days from the customer's receipt date (for domestic transportation only)
+                                   7
+Power         :
+    The ratio of the charge/discharge power to the cell energy value measured multiple times by the battery system,
+    denoted by P. For example, when the cell energy is 1004.8 Wh and the charge/discharge power is 502.4 W, the
+    charge/discharge power is 0.5P; When the cell energy decays to 803.84 Wh and the charge/discharge power is
+    401.92 W, the charge/discharge ratio is 0.5P.
+        /                                                                         P                          1004.8 Wh
+                               502.4 W                               0.5P                    803.84 Wh
+        401.92 W                                    0.5P
+State of charge                :
+    Under unloaded conditions, the ratio of the cell capacity state to the nominal capacity measured in ampere-hour or
+    watt- hour. The abbreviation is expressed by SOC. For example, if the capacity at 314 Ah is 100% SOC, the
+    capacity at 0 Ah is 0% SOC.
+                                                                                                                   SOC
+
+                                                                iv
+                                           -EVE Power CO., LTD Confidential Proprietary-
+
+  Model                                  Specification No.                                         Version
+                     MB31                                          PBRI-MB31-D06-01                               A
+
+                                     314 Ah              100% SOC              0 Ah        SOC     0%
+State of health                :
+    The ratio of actual cell capacity to nominal capacity, abbreviated as SOH. For example, if the cell capacity of
+    314 Ah is 100% SOH, when the cell capacity decays to 251.2 Ah, it’s at 80% SOH.
+                                                      SOH                          314 Ah        100% SOH
+    251.2 Ah         SOH           80%
+Cycle       :
+    A cycle means the cell being charged and discharged once according to the charging and discharging standards. The
+    cell shall be charged and discharged once according to the specified charging and discharging standards as a cycle.
+    The cycle includes short-term normal charging or a combination of regenerative charging and discharging processes.
+    In the charging process, sometimes there is only normal charging and no regenerative charging. The discharge can
+    be formed by combining some partial discharges.
+
+
+
+
+Open circuit voltage                 :
+    The voltage of the cell measured when unloaded or circuit is disconnected. The abbreviation is expressed by OCV.
+                                                                    OCV
+AC resistance              :
+    Apply 1kHz sine wave current between the positive and negative poles of the cell, and the internal resistance
+    obtained is AC resistance, which is abbreviated as ACR. The test method is described in appendix 1.6 of this
+    specification.
+                           1kHz                                                    ACR
+          1.6
+DC resistance              :
+    The ratio of the voltage changes to the corresponding current change under working conditions, and the
+    abbreviation is DCR. The test method is as described in appendix 1.6 of this specification.
+                                                                        DCR                                     1.6
+
+
+Module          :
+    The intermediate product between single cell and pack, which is formed by lithium-ion cells in series and parallel
+    after installing cell monitors and management devices.
+                                                                                            pack
+Pulse current              :
+
+                                                               v
+                                          -EVE Power CO., LTD Confidential Proprietary-
+
+  Model                              Specification No.                                           Version
+                   MB31                                           PBRI-MB31-D06-01                                 A
+
+    The currents that appear periodically are called pulse currents. The pulse currents appear either in the same
+    direction or in alternating positive and negative directions.
+
+
+Compression force             :
+    When the module is assembled, the cell can withstand the force perpendicular to the cell stacking direction.
+
+
+Swelling force         :
+    The force on the clamp due to cell expansion during use, which may caused by inherent characteristic changes, such
+    as the rebound of electrode thickness.
+
+
+
+
+Units of measurement       Refer to following table
+
+
+                                                Table 1 Units of Measurement
+                                                          1
+   No.                       Units                            Abbreviation                       Type of units
+
+
+    1                      Volt                                     V                         Voltage
+
+    2                  Ampere                                       A                         Current
+
+    3            Ampere-Hour              -                         Ah                        Capacity
+
+    4              Watt-Hour          -                             Wh                        Energy
+
+    5                      Ohm                                      Ω                        Resistance
+
+    6                Milliohm                                       mΩ                       Resistance
+
+    7             Degree Celsius                                    ℃                       Temperature
+
+    8                 Millimeter                                    mm                        Length
+
+    9                      Second                                    s                         Time
+
+    10                     Hertz                                    Hz                       Frequency
+
+    11                  Newton                                      N                           Force
+
+    12            Kilogram-Force                                    kgf                         Force
+
+
+
+
+                                                             vi
+                                          -EVE Power CO., LTD Confidential Proprietary-
+
+    Model                                  Specification No.                                               Version
+                      MB31                                                 PBRI-MB31-D06-01                            A
+
+
+1    Scope of Application
+
+This document describes the specification of the MB31 lithium-ion cell manufactured by EVE Power Co., Ltd.
+                         EVE              MB31
+
+2    Cell Specifications
+
+2.1 Product Specifications
+
+                                                 Table 2 Product Specifications
+                                                           2
+
+                      Items                                Specifications                          Remarks
+
+
+               Nominal Capacity
+                                                                314 Ah            0.5P / 0.5P, 25℃ ± 2℃, 2.5 V ~ 3.65 V
+                                                                                                 Fresh cell
+                 Nominal Energy
+                                                               1004.8 Wh
+
+                Nominal Voltage
+                                                                 3.2 V                                 /
+
+        End-of-charge Voltage (Umax)
+                                                                3.65 V                                 /
+                               (Umax)
+
+       End-of-discharge Voltage (Umin)                   2.5 V T >0℃
+                                                                                                       /
+                               (Umin)                    2.0 V T ≤0℃
+            Standard Charging Power
+                                                                 0.5P                             25℃ ± 2℃
+
+      Max. Continuous Charging Power
+                                                                 0.5P                             25℃ ± 2℃
+
+         Standard Discharging Power
+                                                                 0.5P                             25℃ ± 2℃
+
+     Max. Continuous Discharging Power
+                                                                 0.5P                             25℃ ± 2℃
+
+            Initial Internal Resistance                                                AC, 1 kHz, Delivery SOC,
+                                                       0.18 mΩ          0.05 mΩ
+                                                                                    Fresh cell                       SOC
+
+                     Weight
+                                                           5600 g ±300 g                               /
+
+    Dimensions                 Height1                                                           With Terminal
+                                                        207.2 mm ±0.5 mm
+       (With                     1 H1
+
+
+                                                               -1-
+                                        -EVE Power CO., LTD Confidential Proprietary-
+
+  Model                                   Specification No.                                                 Version
+                    MB31                                                 PBRI-MB31-D06-01                                    A
+
+ insulation film)            Height2                                                            Without Terminal
+                                                       204.6 mm ±0.5 mm
+                                 2 H2
+
+                             Length
+                                                       173.7 mm ±0.5 mm                                 /
+                                   L
+
+                                                                                    (300 kgf ±20 kgf compression force,
+                          Thickness
+                                                        71.7 mm ±0.8 mm                       Delivery SOC)
+                                   T
+                                                                                      300 kgf ±20 kgf                       SOC
+
+                    Center distance between
+                           the poles                   123.0 mm ±0.3 mm                                 /
+                                        D
+
+                     Charging Temperature
+   Operation                                                 0℃ ~ 60℃                                   /
+  Temperature
+                    Discharging Temperature
+                                                             -30℃ ~ 60℃                                 /
+
+                             1 year
+    Storage                                                  0℃ ~ 35℃
+                              1                                                              Delivery SOC status
+  Temperature
+                             1 month                                                                 SOC
+                                                             -20℃ ~ 45℃
+                             1
+
+                          First Month
+                                                                3.5% / M              Delivery SOC status, 25°C ±2°C
+ Self-discharge
+                                                                                                 storage
+                       After First Month                                                 SOC            25°C          2°C
+                                                                3.0% / M
+
+
+2.2 Electrical Performance
+
+                                          Table 3 Electrical Performance Parameters
+                                                         3
+
+          Items                                        Specifications                                 Testing Methods
+
+
+                                            Items   Discharging energy     Energy efficiency
+    Rate Charge and        Rate
+                                                                                                        Appendix 1.11
+ Discharge Performance
+                                   0.5P                      E1 *           E1*/E1 ≥ 93.5%                       1.11
+                                   1P                 E2* ≥ 95%*E1*          E3*/E3 ≥ 87%
+
+                                            Items   Discharging energy     Energy efficiency
+ High/Low Temperature      Temp.
+   Charge/Discharge                                                                                     Appendix 1.12
+     Performance                   45℃                E4* ≥ 98%*E0*          E4*/E4 ≥ 93%                        1.12
+     /
+                                   5℃                 E5* ≥ 80%*E0*          E5*/E5 ≥ 76%
+ Capacity Retention and                     Items   Discharging energy     Discharging energy
+                                                                                                        Appendix 1.13
+       Recovery            Temp.                         retention              recovery
+
+                                                               -2-
+                                      -EVE Power CO., LTD Confidential Proprietary-
+
+  Model                                Specification No.                                                  Version
+                     MB31                                             PBRI-MB31-D06-01                                    A
+
+                                                                                                                 1.13
+       100% SOC
+                             25℃ & 28 days          E6* ≥ 95%*E0*           E7* ≥ 97%*E0*
+
+                              45℃ & 7 days          E8* ≥ 95%*E0*           E9* ≥ 97%*E0*
+
+                                        Items           Discharging energy recovery
+          Storage            Temp.
+                                                                                                        Appendix 1.14
+                             25℃ & 28days                        ≥ 98%*E0*                                       1.14
+       50% SOC
+                             45℃ & 28days                        ≥ 97%*E0*
+       Cycle Life              25℃ Cycle                                                                Appendix 1.15
+                                                           8000 cycles, 70% SOH
+                                25℃                                                                               1.15
+                                                                                                    Temperature rise refers
+                                                                                                     to the difference of the
+                               25℃, 0.5P,                                                           cell surface temperature
+  Cell temperature rise                                                                                  before and after
+                                discharge                             10℃                                  discharging
+                             25℃ 0.5P
+
+
+
+     Swelling Force            70% SOH                           ≤ 50000 N                              Appendix 1.16
+                                                                                                                 1.16
+                               60% SOH                           ≤ 60000 N
+
+2.3 Charging Parameters
+
+2.3.1 Charging Mode
+
+                                            Table 4 Charging Mode Parameters
+                                                    4
+        Parameters                     Specifications                                      Conditions
+
+
+
+ Standard charging power
+                                             0.5P                                          25℃ ±2℃
+
+
+   Maximum continuous
+     charging power                          0.5P                                          25℃ ±2℃
+
+
+ Standard charging voltage                                          Single cell ≤ 3.65 V
+                                                                               ≤ 3.65 V
+
+  Standard charging mode                            Charge to 3.65 V with a constant power of 502.4 W
+                                                               502.4 W                     3.65 V
+
+
+
+                                                           -3-
+                                  -EVE Power CO., LTD Confidential Proprietary-
+
+  Model                            Specification No.                                                 Version
+                     MB31                                               PBRI-MB31-D06-01                             A
+
+    Standard charging
+       temperature                                                       25℃ ±2℃
+
+
+                                                                   No matter what charging mode the cell is in, once the
+    Absolute charging
+                                                                      cell temperature exceeds the absolute charging
+    temperature (cell
+                                     0℃ ~ 60℃                                temperature range, stop charging.
+      temperature)
+
+
+
+                                                                   No matter what charging mode the cell is in, once the
+                                                                  cell voltage exceeds the absolute charging voltage, stop
+ Absolute charging voltage           Max 3.8 V
+                                                                                         charging.
+                                              3.8 V
+
+
+
+2.3.2 Other Charging Modes
+
+                              Table 5 Continuous Charging Modes (unit: P-Rate)
+                                          5                              P-Rate
+      Cell temperature /℃
+                                    0          5          10       15      20      25       45      50       55       60
+                     /℃
+  Max charging
+    power             0% ~ 100%
+                                   0.05       0.12        0.3     0.5      0.5     0.5     0.5      0.5      0.5      0
+                        SOC
+                 P
+
+
+2.4 Discharging Parameters
+
+2.4.1 Discharging Mode
+
+                                     Table 6 Discharging Mode Parameter
+                                                      6
+                                 Product
+        Parameters                                                                Conditions
+                              specifications
+
+
+Standard discharging power
+                                  0.5P                                            25℃ ±2℃
+
+   Maximum continuous
+    discharging power             0.5P                                            25℃ ±2℃
+
+
+  Standard discharge mode                       Discharge to 2.5 V with a constant power of 502.4 W
+                                                                 502.4 W                 2.5 V
+
+ Discharge cut-off voltage        2.5 V                                      Temperature T > 0℃
+
+
+                                                           -4-
+                                          -EVE Power CO., LTD Confidential Proprietary-
+
+  Model                                    Specification No.                                                    Version
+                     MB31                                                     PBRI-MB31-D06-01                                  A
+
+                                                                                               T > 0℃
+                                                                                        Temperature T ≤ 0℃
+                                          2.0 V
+                                                                                               T ≤ 0℃
+      Standard discharging
+          temperature                                                          25℃ ±2℃
+
+
+                                                              No matter what discharging mode the cell is on, once the cell
+      Absolute discharging                                 temperature exceeds the absolute discharge temperature range, stop
+       temperature (cell                                                             discharging.
+         temperature)              -35℃ ~ 65℃
+
+
+
+                                                            No matter what kind of discharging mode the cell is on, once the
+                                                              cell voltage is less than the absolute discharge voltage, stop
+Absolute discharging voltage            Min 1.8 V                                       discharging.
+                                             1.8 V
+
+
+
+
+2.4.2 Other Discharging Modes
+
+                                       Table 7 Continuous Discharging Rate (unit: P-Rate)
+                                               7                               P-Rate
+
+             Cell temperature /℃
+                                                     -30       -20      -10     -5        0     5       45       50       55    60
+                             /℃
+  Max discharging power           0% ~ 100%
+                                                     0         0.5      0.5    0.5       0.5   0.5      0.5      0.5      0.5   0
+                   P                SOC
+
+2.5    Safety Performance
+
+                                            Table 8 Safety Performance Parameters
+                                                           8
+                      Items                                            Specifications                          Test Methods
+
+                  Over-charge                                    No fire, No explosion                        Appendix 1.17.1
+                                                                                                                    1.17.1
+                 Over-discharge                                  No fire, No explosion                        Appendix 1.17.2
+                                                                                                                    1.17.2
+              External Short-circuit                             No fire, No explosion                        Appendix 1.17.3
+                                                                                                                    1.17.3
+                   Crush Test                                    No fire, No explosion                        Appendix 1.17.4
+                                                                                                                       1.17.4
+
+
+
+                                                                 -5-
+                                      -EVE Power CO., LTD Confidential Proprietary-
+
+    Model                               Specification No.                                             Version
+                     MB31                                            PBRI-MB31-D06-01                                 A
+
+                   Drop Test                               No fire, No explosion                   Appendix 1.17.5
+                                                                                                         1.17.5
+                 Low Pressure                        No leakage, No fire, No explosion             Appendix 1.17.6
+                                                                                                         1.17.6
+                    Heating                                No fire, No explosion                   Appendix 1.17.7
+                                                                                                         1.17.7
+              Thermal Runaway                              No fire, No explosion                   Appendix 1.17.8
+                                                                                                           1.17.8
+
+Notes
+
+     The descriptions above only represent compliance at the cell level. The safety compliance at the module and the
+     system level requires the customer to perform design verification.
+
+
+
+3    Product End-life Management
+
+The cell life is limited. Customers should establish an effective tracing system to monitor and record the internal
+resistance and capacity of each cell during its life. The measurement method and calculation method of internal
+resistance and capacity need to be discussed and agreed between the customer and EVE. When the internal resistance of
+the cell in use exceeds 150% of the initial internal resistance, or the capacity is less than 60% of nominal capacity, the
+cell should not to be used any more. Violation of this requirement will exempt EVE from its responsibility for product
+quality assurance in accordance with the product sales agreement and this specification, as well as all related liabilities
+such as loss compensation caused thereby.
+
+
+                                       EVE
+150%                            60%                                                 EVE
+
+
+
+4    Application Conditions
+Customer shall ensure strict compliance with the following cell application conditions:
+
+
+
+
+                                                           -6-
+                                          -EVE Power CO., LTD Confidential Proprietary-
+
+  Model                                     Specification No.                                          Version
+                      MB31                                             PBRI-MB31-D06-01                                A
+
+4.1 Customer shall configure a battery management and monitoring system to strictly monitor, manage and protect
+each cell, and provide detailed information of the BMS, including but not limited to its design, features, setting, and data
+file format to EVE for design review and record keeping. And a battery management archive shall be established to keep
+all monitoring data of the cells, so as to be a reference for problems tracing and product quality responsibility division.
+EVE is not responsible for product quality assurance if no complete monitoring data of the battery system during its
+service life is provided.
+
+                                                                                  EVE
+                                                             EVE
+
+
+          EVE
+
+4.2 Waterproof and dustproof problems shall be fully considered in the pack design, and the pack must meet the
+waterproof and dustproof grade stipulated by relevant national standards. EVE is not responsible for the damage (such as
+corrosion, rust, etc.) of the cell caused by waterproof and dustproof problems.
+
+
+
+                                                              EVE
+
+4.3   It is forbidden to mix different types of cells in the same battery system, otherwise, EVE will not be responsible for
+the quality assurance.
+
+                                                          EVE
+
+4.4 The design of the BMS shall meet the safety voltage and operating temperature limitations in Tables 9 and Table 10
+
+                                 9        10
+                                            Table 9 Safety Limit Voltage Parameters
+                                                      9
+       Items                 Categories          Parameters                           Protective Actions
+
+
+
+                            Charging Ends                            When the cell voltage reaches 3.65 V, stop charging.
+                                                    3.65 V
+                                                                                             3.65 V
+
+ Charging Voltage               Third                                                    BMS alarms
+                                                     3.7 V
+                                                                                       BMS
+
+                               Second                                       Reduce cell charging current or power
+                                                    3.75 V
+
+
+
+                                                              -7-
+                                      -EVE Power CO., LTD Confidential Proprietary-
+
+ Model                                 Specification No.                                                  Version
+                    MB31                                              PBRI-MB31-D06-01                                  A
+
+                                                                    Cut off the current, force the cell to stop working and
+                           First                                    lock the BMS until the technician solves the problem.
+                                                   3.80 V                                             ,
+
+
+
+                                                                     When the cell voltage reaches 2.5 V (0℃) or 2.0 V
+                      Discharging              2.5 V (> 0℃)
+                                                                                    (≤0℃), stop charging.
+                           Ends                2.0 V (≤ 0℃)                            2.5 V (> 0℃)           2.0 V (≤ 0℃)
+
+
+
+                           Third               2.0 V (> 0℃)                              BMS alarms
+  Discharging
+    Voltage                                     1.9 V (≤0℃)                            BMS
+
+                        Second                 1.9 V (> 0℃)               Reduce cell discharging current or power
+                                               1.8 V (≤ 0℃)
+
+                                                                    Cut off the current, force the cell to stop working and
+                           First              1.85 V (> 0℃)         lock the BMS until the technician solves the problem.
+                                               1.75 V (≤ 0℃)                                          ,
+
+
+
+                      Short circuit          Short circuit is not        When a short circuit occurs, the overcurrent
+BMS protection         protection                 allowed                 protection device will disconnect the cell.
+   BMS
+
+
+
+  Over current                                                      BMS controls the charging/discharging current within
+                              Reference 2.3 & 2.4
+   protection                                                                           specifications.
+                                       2.3      2.4
+
+
+  Upper limit                                                        The charging capacity shall be less than 113% of the
+charging capacity       Charging capacity < 354.8 Ah                                   nominal capacity.
+                                               354.8 Ah
+                                                                                             113%
+
+
+
+
+                                                             -8-
+                                     -EVE Power CO., LTD Confidential Proprietary-
+
+  Model                                  Specification No.                                             Version
+                   MB31                                               PBRI-MB31-D06-01                                   A
+
+                                    Table 10 Safety Limit Temperature Parameters
+                                                    10
+           Items                  Parameters                                          Remarks
+
+
+
+Recommended operating
+                                                                    Recommended cell using temperature range
+   temperature range             10℃ ~ 45℃
+
+
+
+
+  Maximum operating                                           If the cell temperature exceeds the maximum operating
+     temperature                        60℃                    temperature, the cell power needs to be reduced to 0.
+                                                                                                                     0
+
+
+
+  Minimum operating                                           If the cell temperature exceeds the minimum operating
+     temperature                     -30oC                     temperature, the cell power needs to be reduced to 0.
+                                                                                                                     0
+
+
+                                                         If the battery temperature exceeds the maximum safe temperature,
+                                                         it will cause irreversible and permanent damage to the battery, and
+        Maximum safe                                           the user should not use it higher than the maximum safe
+         temperature                    65℃                                           temperature.
+
+
+
+
+                                                         If the battery temperature exceeds the minimum safe temperature,
+                                                         it will cause irreversible and permanent damage to the battery, and
+        Minimum safe                                        the user should not lower the minimum safe temperature when
+         temperature                 -35℃                                               using it.
+
+
+
+
+                                                           Stop charging/discharging when the temperature exceeds the
+  Over heat protection        Reference 2.3 & 2.4
+                                                                          limitation in this specification
+                                        2.3   2.4
+                                                                                                             /
+
+Notes
+    a) If the cell charging voltage exceeds the cut-off voltage, corresponding protective actions need to be taken. If the
+    cell discharging voltage reaches the cut-off voltage, it is necessary to charge as soon as possible to prevent it from
+    being over-discharged. EVE shall not be responsible for any cell quality issues caused by over-discharge and
+    exceeding the protection voltage.
+
+
+                                                                                            EVE
+
+
+                                                            -9-
+                                      -EVE Power CO., LTD Confidential Proprietary-
+
+  Model                                 Specification No.                                             Version
+                     MB31                                              PBRI-MB31-D06-01                             A
+
+     b) It’s prohibited to charge the cell at low temperatures (lower than 0℃) and the minimum safety temperature of
+     this specification, otherwise EVE will not be responsible for any quality assurance liability. The heat dissipation
+     design of pack may affect cell electrical performance, EVE will not be responsible for any liability regarding cell
+     quality issues caused by the pack heat dissipation design.
+                            0℃                                                       EVE
+                                                                                                      EVE
+
+
+
+4.5 Recommendations for Module Welding Parameters
+
+                                              Table11 Welding Parameters
+                                                      11
+                    Items                             Specifications                          Remarks
+
+
+                      Laser Welding Depth
+                                                        ≤ 2.0 mm                                  /
+
+
+                                                                             The maximum force on the poles in vertical
+                     Max Pressure on Poles
+                                                           700 N                  direction with no deformation.
+   Welding
+Parameter of Al
+    Busbar
+                                                                             The maximum torsion on the poles with no
+                     Max Torque on Poles
+                                                           6 N·m                            loosen.
+
+
+
+                      Max Temperature of                                      The maximum temperature that the poles
+                            Poles                          130℃                 bear before the plastic pad deforms.
+
+
+
+
+4.6 Cell Compression Force
+
+When forming modules, a compression force in the direction of vertical thickness is applied to the cells in order to make
+them better arranged and fixed. If the compression force is too large, the cells may be damaged or even leak. Cell
+compression force test conditions are as follows:
+
+
+
+
+-Compression area                173.7 mm × 204.6 mm (L × H2)
+-Compression speed                0.02 mm/s
+-Compression direction               Y direction Y
+-Cell SOC         SOC 15 % ~ 40 %
+
+                                                           - 10 -
+                                      -EVE Power CO., LTD Confidential Proprietary-
+
+  Model                                  Specification No.                                            Version
+                     MB31                                            PBRI-MB31-D06-01                                 A
+
+
+
+
+                                         Fig. 12 Diagram of MB31 cell directions
+                                                   12 MB31
+
+
+                                     Table 13 Cell Compression Force Limit Parameters
+                                                 13
+                                     Items                                                  Compression Force
+
+
+
+                      Recommended compression force
+                                                                                             3000 N ~ 7000 N
+
+
+                 Instantaneous maximum compression force
+                                                                                                ≤ 10000 N
+
+
+The compression force of the cell shall be no larger than 10000 N, otherwise the cell may be damaged.
+                               10000 N
+
+4.7 Cell Swelling Force
+
+The inherent characteristics such as the rebound of the electrode thickness may lead to cell expansion during use which
+generates force on the clamp, and the force increases with the attenuation of the cell capacity. The cell swelling force at
+BOL and EOL (60% SOH) refer to Table 3:
+
+
+                            BOL      EOL 60% SOH                         3
+Customer shall fully consider the influence of the cell swelling force when designing the module. The product generates
+expansion force during use, and the expansion force is about 60000 N when the cell capacity attenuates to 60% under the
+test conditions of 15 mm steel plate + 0.0 mm GAP (the space for cells to expand). Customers shall consider the
+reliability of structural strength in the product design process, and it is suggested to reserve 2.0 mm ~ 2.5mm expansion
+space while grouping the cells.
+                                                                                                    15 mm        + 0.0 mm
+GAP                                                   60%                60000 N
+
+
+                                                            - 11 -
+                                      -EVE Power CO., LTD Confidential Proprietary-
+
+  Model                                 Specification No.                                              Version
+                     MB31                                              PBRI-MB31-D06-01                                A
+
+                                       2.0 mm ~ 2.5 mm
+
+4.8 Recommended Temperature Control
+
+The recommended temperature collection points are the poles and the code when collecting temperature of the cell
+surface.The cell thermodynamic parameters needed in the thermal management system are shown in the following table.
+
+
+
+
+                                     Table 14 Cell Thermal Conductivity Parameters
+                                                  14
+                                                                        Thermal Conductivity W/(m·K)
+                                                                                        W/(m·K)
+           Mean thermal conductivity
+                                                            X/Z direction                           Y direction
+
+
+                                                               9 ~ 11 W/(m·K)                       2 ~ 3 W/(m·K)
+
+
+
+                                                                        Heat Capacity       (kJ/(kg·K))
+                Mean heat capacity
+
+                                                                              0.9 ~ 1.1 kJ/(kg·K)
+
+
+
+
+4.9 After charging, the cell should be used as soon as possible to avoid loss of usable capacity due to self-discharge. If
+long-term storage is required, adjust the cell SOC to 30% ~ 40%. The recommended storage conditions are: 0℃ ~ 25℃,
+relative humidity ≤ 60%.
+
+                                                                                                SOC               30% ~ 40%
+SOC                           0℃ ~ 25℃                 ≤ 60%
+
+4.10 The state of charge (SOC, capacity state) of the cell should be kept at 15% ~ 40% during storage. In order to
+prevent the performance differences after long-term storage (more than three months), perform a standard
+charge-discharge cycle every 3 months. It is recommended that the storage time after receiving the cells should not
+exceed half a year to avoid quality problems due to storage overdue.
+
+                             SOC                            15% ~ 40%
+            3
+
+
+
+
+                                                          - 12 -
+                                        -EVE Power CO., LTD Confidential Proprietary-
+
+    Model                                 Specification No.                                             Version
+                      MB31                                             PBRI-MB31-D06-01                                 A
+
+4.11     It is not allowed to ship with inflammable, explosive and corrosive articles in the same vehicle during
+transportation, and stacking is prohibited during large package transportation; The product shall not be exposed to rain,
+snow and other liquid substances without any protection, or suffer from mechanical damage;
+
+
+
+
+4.12 While handling, lift trucks or special tools shall be used to load and unload products; Handle with care, and do not
+throw or squeeze, which may cause cell damage or personal injury. It is strictly prohibited to put cells together with
+corrosive substances such as acid and alkali.
+
+
+
+
+5    Safety Precautions
+
+      It is strictly forbidden to immerse the cell in water. When it is not in use, it should be placed in a cool and dry
+environment.
+
+
+      Do not over-charge the cell. Otherwise, cell overheating and fire may occur. During cell installation and use,
+hardware and software must be protected against multiple over-charge failures. See 4.3 of this specification for the
+minimum requirements of protection.
+
+
+                                                     4.3
+      It’s necessary to set a reasonable charging time limit, otherwise, the cell may overheat, resulting in thermal runaway
+or fire. BMS management failure of this kind shall be considered during module design.
+
+
+                             BMS
+      If improper charge termination occurs, the root reasons shall be found and resolved before reuse to avoid negative
+effects on electrical and safety performances.
+
+
+      It is forbidden to over-discharge. During the normal use of the cell, charge the cell regularly to keep the voltage
+above 2.8 V, so as to avoid over-discharge.
+                                                                                                        2.8 V
+      It is forbidden to use or place the cell at a high temperature environment. Otherwise, cell overheat, function failure
+or life shorten may occur.
+
+
+      The temperature of the cell shall not exceed 65℃ in any normal use, otherwise the BMS must shut down the cell
+
+                                                             - 13 -
+                                        -EVE Power CO., LTD Confidential Proprietary-
+
+    Model                                 Specification No.                                            Version
+                     MB31                                                PBRI-MB31-D06-01                              A
+
+and stop cell operation.
+                                                           65℃                          65℃
+
+
+    Please use a special charger for lithium-ion batteries when charging.
+
+
+    During use, please connect the positive and the negative of the cell strictly according to the labels and instructions,
+and reverse charging is forbidden.
+
+
+    It is forbidden to use metal to directly connect the positive and the negative of the cell to short-circuit. Otherwise,
+strong current and high temperature may cause personal injury or fire.
+
+
+    It is forbidden to transport or store the cell with metal, such as hairpins, necklaces, etc.
+
+
+    It is forbidden to knock, throw, step on or bend the cell.
+
+
+    It is forbidden to directly weld the cell.
+
+
+    It is forbidden to directly pierce the cell with nails or other sharp objects.
+
+
+    Prevent the cell from mechanical shock, collision and pressure impact. Otherwise, the cell may be short-circuited
+internally, resulting in high temperature and fire.
+
+
+    It is forbidden to use it in places with strong static electricity and strong magnetic fields; otherwise cell safety
+protection devices may be damaged and cause safety hazards.
+
+
+    Customer shall securely fix the cell to a solid surface and bind the power cord in a proper place to avoid arcing and
+sparks caused by friction.
+
+
+
+
+    It is forbidden to use plastic for cell encapsulation and electrical connection. Improper electrical connection may
+cause overheat during cell use.
+
+
+
+
+    If the cell leaks and the electrolyte spills onto the skin or clothes, immediately wash the affected area with running
+
+                                                              - 14 -
+                                       -EVE Power CO., LTD Confidential Proprietary-
+
+    Model                               Specification No.                                              Version
+                     MB31                                             PBRI-MB31-D06-01                                 A
+
+water. If the cell leaks and the electrolyte enters the eyes, mouth, nose and other open parts of the human body,
+immediately wash with plenty of water and seek medical treatment immediately, otherwise serious injuries will be
+caused to the human body. No person or animal is allowed to swallow any part of the cell or any substance contained in
+the cell.
+
+
+
+
+    If the cell emits peculiar smell, heat, discoloration, deformation, or any abnormality during use, storage, or charging,
+immediately remove the cell from the device or charger and stop using it.
+
+
+
+
+    It is prohibited to disassemble the product without the written consent of EVE.
+            EVE
+
+6    Disclaimer
+
+    If the product demand party or user does not use the product in accordance with the provisions of this specification,
+     EVE will no longer take any relevant responsibility such as product quality assurance liability and loss
+     compensation caused thereby. In case of any negative impact on EVE's reputation due to the above-mentioned
+     actions, EVE reserves the right to investigate the legal liability of the product demand party.
+                                                                                EVE
+                                                               EVE                              EVE
+
+
+    EVE reserves the right to modify the product specification. Before ordering EVE products, customers need to
+     confirm the latest status of the products in advance with EVE.
+     EVE                                                       EVE                  EVE
+    This specification is written in both Chinese and English. In case of any difference between the Chinese version and
+     the English version, the Chinese version shall prevail.
+
+
+
+
+                                                            - 15 -
+                                       -EVE Power CO., LTD Confidential Proprietary-
+
+    Model                                Specification No.                                         Version
+                     MB31                                              PBRI-MB31-D06-01                           A
+
+7    Risk Warning
+
+7.1 Warning Declaration
+
+
+                                                        Warning
+         The cell has potential hazards. Please take proper precautions when operating and maintaining the
+         cell!
+         The cell must be operated with proper tools and protective equipment.
+         Cell maintenance must be performed by professionals with cell expertise and safety training.
+         Failure to comply with these warnings may result in multiple disasters.
+
+
+
+
+7.2 Types of Hazards
+
+Customer must be aware of the following potential hazards in the use and operation of cells:
+
+
+a) There is a risk from electric shocks or electric arcs during operation.
+
+
+b) There is a risk from the electrolyte or other chemicals.
+
+
+c) Proper operation methods and protective equipment shall be selected to avoid accidental short circuit, leading to
+electric arcs, explosion or thermal runaway.
+
+
+
+8    Others
+
+8.1 Rights and Obligations of EVE EVE
+
+    EVE shall inspect according to the inspection standards in the protocol signed with the customer, and the products
+provided shall meet the requirements of various parameters in the protocol;
+     EVE
+
+    EVE shall provide customer with stable and reliable products confirmed by both parties;
+     EVE
+
+    EVE is obliged to provide high-quality services for its products, and the service standards shall be in accordance
+with the standards promised by EVE;
+
+                                                              - 16 -
+                                       -EVE Power CO., LTD Confidential Proprietary-
+
+    Model                                Specification No.                                              Version
+                     MB31                                              PBRI-MB31-D06-01                                 A
+
+     EVE                                                       EVE
+
+    EVE shall provide timely technical support and service in case of any problem or failure during the use and
+maintenance of system products by customer.
+                                                                        EVE
+
+8.2 Rights and Obligations of Customer
+
+    Customer must conduct production in strict accordance with the technical data provided by EVE, and strictly
+implement the cell prevention measures, safety limits and cell operation instructions in the technical data provided by
+EVE.
+                       EVE                                             EVE
+
+
+    Customer has the obligation to ensure the safety of products by EVE and shall take corresponding fire prevention,
+waterproof and other measures.
+                       EVE
+    Customer has the obligation to make fair and detailed use records and monitoring data of product operation for
+EVE's products, which can be used as a reference for the division of product quality responsibilities. If there is no
+complete monitoring data within the service life of the battery system, EVE shall not be responsible for product quality
+assurance.
+                     EVE
+                                                                     EVE
+    Customer has the obligation to notify EVE's personnel to be present and be informed of the actual situation when
+products of EVE operate abnormally.
+                     EVE                                               EVE
+    In the process of product manufacturing, customer shall take all corresponding responsibilities for the problems or
+accidents caused by the operation in violation of the safety rules, the use beyond the conditions specified in this technical
+agreement, or the combination of the product and the circuit (not the quality defects of the product itself).
+
+
+                                                      EVE
+    Any matter not mentioned in this specification must be negotiated and determined by both parties.
+
+
+
+8.3 Confidentiality agreement
+
+The customer shall keep the cooperation content highly confidential. Without the permission of EVE, the customer shall
+not disclose any content of the technical agreement to a third party. Otherwise, the customer will be held responsible
+
+
+                                                            - 17 -
+                                      -EVE Power CO., LTD Confidential Proprietary-
+
+    Model                              Specification No.                                      Version
+                    MB31                                          PBRI-MB31-D06-01                      A
+
+according to relevant laws.
+                                      EVE
+
+
+
+9    Contact Information
+
+Address: EVE Power Co., Ltd., No. 68 Jingnan Avenue High-Tech Zone, Duodao District, Jingmen, Hubei.
+Tel 86-0724-6079688
+Website     http://www.evepower.com
+                                              ·                  68
+             86-0724-6079688
+       http://www.evepower.com
+
+
+
+
+                                                        - 18 -
+                            -EVE Power CO., LTD Confidential Proprietary-
+
+ Model                       Specification No.                              Version
+               MB31                                      PBRI-MB31-D06-01             A
+
+
+Appendix 1: Cell Drawing of MB31        1   MB31
+
+
+
+
+                            Fig. 15 Diagram of cell size and appearance
+                                       15
+
+
+
+
+                                               - 19 -
+                                      -EVE Power CO., LTD Confidential Proprietary-
+
+  Model                                 Specification No.                                              Version
+                     MB31                                               PBRI-MB31-D06-01                             A
+
+
+Appendix 2: Test Conditions and Methods                       2
+
+1.1 Environmental Conditions
+
+     Unless otherwise specified, the test should be carried out in an environmental temperature of 25°C ± 2°C, relative
+humidity of 10% ~ 90%, and atmospheric pressure of 86 kPa to 106 kPa. The room temperature mentioned in this
+specification refers to 25℃ ± 2℃.
+                                         25℃ ± 2℃                     10% ~ 90%                86 kPa ~ 106 kPa
+                                         25℃ ±2℃
+
+1.2 Measuring Instruments
+
+     The accuracy of measuring instruments shall meet the following requirements:
+
+
+     A. Voltage measuring device                     ±0.05 % FS
+     B. Current measuring device                     ±0.05 % FS
+     C. Temperature measuring device                      ± 1℃
+     D. Dimension measuring device                      ±0.01 mm
+     E. Weight measuring device                     ±0.1 g
+     Note: During the testing process, voltage, current, ambient temperature, and cell temperature must be recorded. It is
+recommended to collect the cell temperature at the terminal and the center of the large surface (or side surface).
+
+
+
+
+1.3 Test Clamp Preparation and Installation
+
+1.3.1 Ordinary Steel Clamp
+
+     The single cell shall be clamped with steel splints (thickness: 12 mm). The splints need to cover the large surfaces
+of the cell and be fixed with 6 M8 bolts. All sides of the splints need to be covered with insulating film. Clamp as shown
+below:
+                                        12 mm                                                          6    M8
+
+
+
+
+                                                             - 20 -
+                                       -EVE Power CO., LTD Confidential Proprietary-
+
+  Model                                 Specification No.                                                  Version
+                      MB31                                              PBRI-MB31-D06-01                               A
+
+
+
+
+               Fig. 1 Diagram of the clamp                         Fig. 2 Diagram of the clamp covered with insulation film
+                       1                                                            2
+
+
+     Place the cell (15% ~ 40% SOC) which is covered with blue film (material: PET, thickness: 0.1 mm) and top film
+(material: PC, thickness: 0.3 mm) in the middle of the splint, fix the clamp with 6 M8 bolts to ensure the initial
+compression force on the cell is 300 kgf ± 20 kgf,. Then use a micrometer to measure the thickness of the cell (at upper,
+middle and bottom) with splints, and the thickness tolerance shall be controlled within 0.3 mm.
+                             PET         0.1 mm                             PC           0.3 mm             15% ~ 40% SOC
+                                   6     M8                                                         300 kgf ±20 kgf
+                                                                                  0.3 mm
+
+
+
+
+            Fig. 3 Diagram of cell filming                                   Fig. 4 Diagram of cell with clamp
+                  3                                                                  4
+
+1.3.2 Swelling Force Clamp
+
+     Place the cell (15% ~ 40% SOC) which is covered with blue film (material: PET, thickness: 0.1 mm) and top film
+(material: PC, thickness: 0.3 mm) in the middle of the splint, and adjust the swelling force clamp pre-tensioning device
+until the initial compression force is (300 kgf ± 20 kgf). Then use a micrometer to measure the thickness of the cell (at
+upper, middle and bottom) with splints, and the thickness tolerance shall be controlled within 0.3 mm.
+                             PET         0.1 mm                             PC           0.3 mm             15% ~ 40% SOC
+                                                                                                    300 kgf ±20 kgf
+                                                                                                  0.3 mm
+
+
+
+                                                          - 21 -
+                                        -EVE Power CO., LTD Confidential Proprietary-
+
+  Model                                   Specification No.                                        Version
+                      MB31                                            PBRI-MB31-D06-01                             A
+
+
+
+
+                                      Fig. 5 Diagram of cell with swelling force clamp
+                                                   5
+1.4 Dimensions
+
+     Test instrument: Automatic wrapping machine;
+
+
+     Test method: Use the wrapping machine to measure the length, width and height of the cell. And apply a
+300 kgf ±20 kgf force on it.
+                                                                          300 kgf ±20 kgf
+     The thickness of the cell will increase as the SOC increases as well as with the using time. The thickness here
+indicates the thickness of the cell at delivery.
+                      SOC
+
+1.5 Weight
+
+     Test instrument: Electronic scale;
+
+
+     Test method: measure the weight of the cell with the electronic scale.
+
+
+
+1.6 Internal Resistance
+
+     a. ACR: test the cell at delivery SOC with 1kHz sine wave current at room temperature.
+     a.                ACR                              SOC            1 kHz
+     b. DCR: Charge the cell to 3.65 V with constant current of 0.5C, and then charge at a constant voltage of 3.65 V
+until the current decreases to 0.05C. Rest for 30 minutes, and discharge at a constant current of 0.5C for 60 minutes
+afterwards (adjust the SOC to 50%). Then rest for 1 h, and record the voltage V1 at the end of the period. Discharge the
+
+
+                                                            - 22 -
+                                        -EVE Power CO., LTD Confidential Proprietary-
+
+  Model                                  Specification No.                                                Version
+                     MB31                                                   PBRI-MB31-D06-01                             A
+
+cell with a constant current of 1C for 10 seconds and record the voltage V2 at the end of the rest, and calculate the DCR.,
+DCR= (V1 - V2) × 1000 / 314.0 (mΩ).
+     b.                DCR               0.5C                           3.65 V                                   0.05C
+           30 min              0.5C            60 min         SOC           50%       1h                         V1      1C
+             10 s                         V2            DCR DCR= (V1 - V2) × 1000 / 314 (mΩ)
+
+1.7 Pretreatment
+
+     Before the formal test, pretreat the cell to ensure it is activated and stable. The steps are as follows:
+
+
+     a. Charge the cell according to the standard charging mode;
+     a.
+     b. Discharge the cell according to the standard discharging mode;
+     b.
+     c. Repeat a~b no more than 5 times;
+     c.       a~b          5
+     If the discharge capacity of the cell changes no more than 3% of the nominal capacity for two consecutive times, it
+is considered that the cell has completed the pretreatment, and the pretreatment can be terminated.
+                                                                       3%
+
+1.8 Charge Calibration
+
+     At the ambient temperature of 25℃ ±2℃, rest for 5 h;
+     Discharge at a constant power of 502.4 W to 2.5 V, and rest for 30 min;
+     Charge at a constant power of 502.4 W to 3.65 V, and rest for 30 min.
+                    25℃ ±2℃                        5h
+                502.4 W                   2.5 V           30 min
+                502.4 W                   3.65 V           30 min
+
+1.9 Discharge Calibration
+
+     At the ambient temperature of 25℃ ±2℃, rest for 5 h;
+     Charge at a constant power of 502.4 W to 3.65 V, and rest for 30 min;
+     Discharge at a constant power of 502.4 W to 2.5 V, and rest for 30 min.
+                    25℃ ±2℃                        5h
+                502.4 W                   3.65 V           30 min
+                502.4 W                   2.5 V           30 min
+
+
+
+                                                              - 23 -
+                                        -EVE Power CO., LTD Confidential Proprietary-
+
+  Model                                      Specification No.                                            Version
+                      MB31                                                      PBRI-MB31-D06-01                         A
+
+1.10 Capacity and Energy Calibration
+
+     Capacity calibration is to discharge the cell according to (1.9) at the ambient temperature of 25℃ ±2℃. Charge the
+cell at a constant power of 502.4 W to 3.65 V and rest for 30 min. Discharge the cell at a constant power of 502.4 W to
+2.5 V and rest for 30 min. Repeat 5 times and record the average of the last three charging energy as E0, the average of
+the last three discharging energy as E0* and the average of the last three discharging capacity as C0*.
+                               25℃ ±2℃                             1.9                      502.4 W                 3.65 V
+     30 min          502.4 W                    2.5 V            30 min           5         3                       E0       3
+                        E0*      3                               C0*
+
+1.11 Rate Discharge Performance
+
+     Discharge the cell according to (1.9) at the ambient temperature of 25°C ±2°C;
+     Charge the cell to 3.65 V at a constant power of 502.4 W and rest for 30 min, note as E1;
+     Discharge to 2.5 V at a constant power of 502.4 W and rest for 30 min, note as E1*;
+     Charge the cell to 3.65 V at a constant power of 1004.8 W and rest for 30 min, note as E2;
+     Charge the cell to 3.65 V at a constant power of 502.4 W and rest for 30 min;
+     Discharge to 2.5 V at a constant power of 1004.8 W and rest for 30 min, note as E2*;
+     Discharge the cell to 2.5 V at a constant power of 502.4 W and rest for 30 min;
+     Charge the cell to 3.65 V at a constant power of 1004.8 W and rest for 30 min, note as E3;
+     Discharge to 2.5 V at a constant power of 1004.8 W and rest for 30 min, note as E3*;
+     Discharge to 2.5 V at a constant power of 502.4 W and rest for 30 min;
+     1P discharge energy retention rate = E2*/ E1*;
+     0.5P energy efficiency = E1*/ E1;
+     1P energy efficiency = E3*/ E3.
+                     25℃ ±2℃                                     1.9
+          502.4 W                3.65 V             30 min               E1
+          502.4 W                2.5 V            30 min               E1*
+          1004.8 W                   3.65 V             30 min             E2
+          502.4 W                3.65 V             30 min
+          1004.8 W                   2.5 V          30 min               E2*
+          502.4 W                2.5 V            30 min
+          1004.8 W                   3.65 V             30 min             E3
+          1004.8 W                   2.5 V          30 min               E3*
+          502.4 W                2.5 V            30 min
+     1P                   = E2*/ E1**100%
+
+                                                                  - 24 -
+                                     -EVE Power CO., LTD Confidential Proprietary-
+
+  Model                                  Specification No.                                           Version
+                     MB31                                           PBRI-MB31-D06-01                           A
+
+    0.5P            = E1*/ E1*100%
+    1P             = E3*/ E3*100%
+
+1.12 High/Low Temperature Discharge Performance          /
+
+1.12.1 45℃ Charge/discharge Performance 45℃
+
+    Discharge the cell according to (1.9) at the ambient temperature of 25°C ±2°C;
+    Rest the cell for 5 h under the ambient temperature of 45°C ±2°C;
+    Charge to 3.65 V at a constant power of 502.4 W and then rest for 30 min, note the energy as E4;
+    Discharge to 2.5 V at a constant power of 502.4 W and rest for 30 min, note the energy as E4*;
+    Discharge energy retention rate = E4*/ E0*, energy efficiency = E4*/ E4.
+                   25℃ ±2℃                              1.9
+         45℃ ±2℃               5h
+         502.4 W                3.65 V         30 min          E4
+         502.4 W                2.5 V         30 min,         E4*
+                      = E4*/ E0**100%              = E4*/ E4*100%
+
+1.12.2 5℃ Charge-discharge Performance 5℃
+
+    Discharge the cell according to (1.9) at the ambient temperature of 25°C ±2°C;
+    Rest the cell for 5 h at the ambient temperature of 5°C ±2°C;
+    Charge to 3.65 V at a constant power of 502.4 W and then rest for 30 min, note the energy as E5;
+    Discharge to 2.5 V at a constant power of 502.4 W and rest for 30 min, note the energy as E5*;
+    Discharge energy retention rate = E5*/ E0*, energy efficiency = E5*/ E5.
+                   25℃ ±2℃                              1.9
+         5℃ ±2℃               5h
+         502.4 W                3.65 V         30 min          E5
+         502.4 W                2.5 V         30 min          E5*
+                      = E5*/ E0**100%              = E5*/ E5*100%
+
+1.13 Capacity Retention and Capacity Recovery
+
+1.13.1 25℃ Capacity Retention and Capacity Recovery 25 ℃
+
+    Charge the cell according to (1.8) at the ambient temperature of 25°C ±2°C;
+    Store the cell for 28 days at the ambient temperature of 25°C ±2 °C;
+    Discharge to 2.5 V at a constant power of 502.4 W and rest for 30 min, note the energy as E6*;
+    Charge to 3.65 V at a constant power of 502.4 W and rest for 30 min, note as E6;
+
+
+                                                         - 25 -
+                                      -EVE Power CO., LTD Confidential Proprietary-
+
+  Model                                   Specification No.                                           Version
+                   MB31                                              PBRI-MB31-D06-01                           A
+
+    Discharge to 2.5 V at a constant power of 502.4 W and rest for 30 min, note the energy as E7*;
+    Discharge energy retention rate = E6*/ E0*; Discharge energy recovery rate = E7*/ E0*.
+                 25℃ ±2℃                                 1.8
+            25℃ ±2℃                   28
+       502.4 W                 2.5 V           30 min,         E6*
+       502.4 W                 3.65 V           30 min          E6
+       502.4 W                 2.5 V           30 min,         E7*
+                     = E6*/ E0**100%                       = E7*/ E0**100%
+
+1.13.2 45℃ Capacity Retention and Capacity Recovery 45 ℃
+
+    Charge the cell according to (1.8) at the ambient temperature of 25°C ±2°C;
+    Store the cell for 7 days at 45°C ±2°C and rest for 5 h at 25°C ±2°C;
+    Discharge to 2.5 V at a constant power of 502.4 W and rest for 30 min, note the energy as E8*;
+    Charge to 3.65 V at a constant power of 502.4 W and rest for 30 min, note the energy as E7;
+    Discharge to 2.5 V at a constant power of 502.4 W and rest for 30 min, note the energy as E9*;
+    Discharge energy retention rate = E8*/ E0*; Discharge energy recovery rate = E9*/ E0*.
+                 25℃ ±2℃                                 1.8
+            45℃ ±2℃                   7         25℃±2℃                5h
+       502.4 W                 2.5 V           30 min          E8*
+       502.4 W                 3.65 V           30 min          E7
+       502.4 W                 2.5 V           30 min,         E9*
+                     = E8*/ E0**100%                       = E9*/ E0**100%
+
+1.14 Storage
+
+1.14.1 25℃ Storage 25℃
+
+    Charge the cell according to (1.8) at 25°C ±2°C;
+    Discharge for 60 min at a constant power of 502.4 W and rest for 30 min;
+    Store the cell for 28 days at 25°C ±2°C and rest for 5 h at 25°C ±2°C;
+    Discharge to 2.5 V at a constant power of 502.4 W and rest for 30 min;
+    Charge to 3.65 V at a constant power of 502.4 W and rest for 30 min, note the energy as E8;
+    Discharge to 2.5 V at a constant power of 502.4 W and rest for 30 min, note the energy as E10*;
+    Charge energy recovery rate = E8/ E0, discharge energy recovery rate = E10*/ E0*.
+                 25℃ ±2℃                                 1.8
+       502.4 W               60 min           30 min
+
+
+                                                          - 26 -
+                                        -EVE Power CO., LTD Confidential Proprietary-
+
+ Model                                    Specification No.                                           Version
+                    MB31                                                  PBRI-MB31-D06-01                       A
+
+             25℃ ±2℃                    28           25℃±2℃                 5h
+       502.4 W                   2.5 V          30 min
+       502.4 W                   3.65 V             30 min          E8
+       502.4 W                   2.5 V          30 min             E10*
+                      = E8/ E0*100%                          = E10*/ E0**100%
+
+1.14.2 45℃ Storage 45℃
+
+    Charge the cell according to (1.8) at the ambient temperature of 25°C ±2°C;
+    Discharge for 60 min at a constant power of 502.4 W and rest for 30 min;
+    Store the cell for 28 days at the ambient temperature of 45°C ± 2°C and rest for 5 h at the ambient temperature of
+25°C ±2°C;
+    Discharge to 2.5 V at a constant power of 502.4 W and rest for 30 min;
+    Charge to 3.65 V at a constant power of 502.4 W and rest for 30 min;
+    Discharge to 2.5 V at a constant power of 502.4 W and rest for 30 min, note the energy as E10*;
+    Discharge energy recovery rate = E10*/ E0*.
+                  25℃ ±2℃                                    1.8
+       502.4 W                 60 min          30 min
+             45℃±2℃                  28             25℃±2℃                 5h
+       502.4 W                   2.5 V          30 min
+       502.4 W                   3.65 V             30 min
+       502.4 W                   2.5 V          30 min             E11*
+                      = E11*/ E0**100%
+
+1.15 25℃ Cycle life 25℃
+
+    Before the test, prepare and install the clamp according to 1.3.1.
+                  1.3.1
+    Pre-cycle initial capacity test: test the cell energy according to (1.10).
+                                             1.10
+    Cycle test: at ambient temperature of 25℃ ±2℃;
+                            25℃ ±2℃
+    a. Discharge the cell in accordance with (1.9);
+    b. Charge the cell to 3.65 V at a constant power of 502.4 W and rest for 30 minutes;
+    c. Discharge to 2.5 V at a constant power of 502.4 W and rest for 30 minutes;
+    d. Repeat steps b~c 8000 cycles.
+
+
+                                                              - 27 -
+                                             -EVE Power CO., LTD Confidential Proprietary-
+
+  Model                                       Specification No.                                              Version
+                      MB31                                                    PBRI-MB31-D06-01                              A
+
+     a.                    1.9
+     b.     502.4 W                       3.65 V        30 min
+     c.     502.4 W                       2.5 V        30 min
+     d.       b~c           8000
+     Capacity test after cycling at ambient temperature of 25℃ ± 2℃:
+     Charge the cell to 3.65 V at a constant power of 0.5P, rest for 30 min; Discharge to 2.5 V at a constant power of 0.5P,
+rest for 30 min; Charge the cell to 3.65 V at a constant power of 0.5P, rest for 30 min; Discharge to 2.5 V at a constant
+power of 0.5P, record the discharge capacity C11*. rest for 30 min; The capacity retention rate = C11* / 314 Ah ×100%.
+          25℃ ± 2℃                                              502.4 W                  3.65 V           30 min       502.4 W
+             2.5 V               30 min      502.4 W                      3.65 V   30 min         502.4 W                  2.5 V
+                    C11*            30 min                       = C11* / 314 Ah *100%
+     When the cell is at 80% SOH and 70% SOH, modify the charging and discharging power according to the capacity
+of the cell: 100% ~ 80% SOH, 502.4 W; 80% ~ 70% SOH; 401.92 W; 70% ~ 60% SOH, 351.68 W.
+             80% SOH 70% SOH                                                       100% ~ 80% SOH 502.4 W 80% ~ 70%
+SOH 401.92 W 70% ~ 60% SOH 351.68 W
+
+1.16 Swelling Force Test
+
+     Prepare and install the clamp according to 1.3.2. before the test.
+                    1.3.2
+     Cycle according to (1.15.1), and record cell swelling force and discharge capacity retention rate during test process.
+             1.15.1
+
+1.17 Safety Performance
+
+1.17.1 Over-charge Test
+
+     Charge the cell according to (1.8) at the ambient temperature of 25℃ ± 2℃, and install the test clamp according to
+the methods in (1.3.1). Charge the cell to 5.475 V at a constant current of 314 A or for 1 hour, and then stop charging.
+Observe for 1 hour. (Refer to GB/T 36276-2018 Lithium Ion Battery for Electrical Energy Storage)
+                    25℃ ±2℃                                     1.8                               1.3.1
+   314 A                            5.475 V                     1h                       1h          GB/T 36276-2018
+
+
+
+1.17.2 Over-discharge Test
+
+     Charge the cell according to (1.8) at the ambient temperature of 25℃ ± 2℃, and install the test clamp according to
+the methods in (1.3.1). Discharge the cell to 0 V at a constant current of 314 A or for 90 min, and then stop discharging.
+
+
+                                                                 - 28 -
+                                         -EVE Power CO., LTD Confidential Proprietary-
+
+  Model                                   Specification No.                                          Version
+                     MB31                                               PBRI-MB31-D06-01                            A
+
+Observe for 1 hour. (Refer to GB/T 36276-2018 Lithium Ion Battery for Electrical Energy Storage)
+                   25℃ ±2℃                                  1.8                             1.3.1
+   314 A                     90 min                0V                          1h         GB/T 36276-2018
+
+
+
+1.17.3 External Short-circuit Test
+
+     Charge the cell according to (1.8) at the ambient temperature of 25℃ ± 2℃, and install the test clamp according to
+the methods in (1.3.1). Short-circuit the positive and negative terminals of the cell externally for 10 min, and the
+resistance value of the external circuit shall be less than 5 mΩ. Observe for 1h. (Refer to GB/T 36276-2018 Lithium Ion
+Battery for Electrical Energy Storage)
+                   25℃ ±2℃                                 1.8                              1.3.1
+                                10 min                                5 mΩ          1h        GB/T 36276-2018
+
+
+
+1.17.4 Crush Test
+
+     At the ambient temperature of 25℃ ± 2℃, charge the cell according to (1.8). And carry out the test under the
+following conditions:
+                   25℃ ±2℃                                  1.8
+     a) Crush direction: apply pressure perpendicular to the direction of the cell plate;
+     b) The form of the crush plate: a semi-cylinder with a radius of 75 mm, the length (L) of the semi-cylinder is
+          greater than the size of the cell being crushed (refers to the figure below);
+     c) Crush speed: (5 ±1) mm/s;
+     d) Crush degree: stop crushing when the voltage reaches 0V or the deformation reaches 30% or the crushing force
+          reaches (13000 ±780) N; keep it for 10 minutes.
+     e) Observe it for 1h. (Refer to GB/T 36276-2018 Lithium Ion Battery for Electrical Energy Storage)
+     a)
+     b)                       75 mm                                        L
+     c)              5 ±1 mm/s
+     d)                          0V                  30%                       13000 ±780 N                     10 min
+     e)       1h           GB/T 36276-2018
+
+
+
+
+                                                             - 29 -
+                                      -EVE Power CO., LTD Confidential Proprietary-
+
+  Model                                Specification No.                                             Version
+                    MB31                                             PBRI-MB31-D06-01                                A
+
+
+
+
+                                           D 75 mm
+
+
+
+
+                                           Fig. 6 Diagram of the Extrusion Device
+                                                     6
+
+1.17.5 Drop Test
+
+     At the ambient temperature of 25℃ ± 2℃, charge the cell according to (1.8). Drop the cell from a height of 1.5
+meter to the concrete floor with its positive or negative terminals downwards. Then observe it for 1 hour. (Refer to GB/T
+36276-2018 Lithium Ion Battery for Electrical Energy Storage)
+                  25℃ ±2℃                                1.8                                           1.5 m
+                            1h          GB/T 36276-2018
+
+1.17.6 Low Pressure Test
+
+     At the ambient temperature of 25℃ ± 2℃, charge the cell according to (1.8), and then install the test clamp
+according to (1.3.1). Put the cell into the low-pressure box, adjust the pressure to 11.6 kPa, keep the temperature at 25℃
+± 2℃, and rest for 6 h. Then observe for 1 hour. (Refer to GB/T 36276-2018 Lithium Ion Battery for Electrical Energy
+Storage)
+                  25℃ ±2℃                                1.8                              1.3.1
+                                                  11.6 kPa            25℃ ± 2℃             6 h         1 h          GB/T
+36276-2018
+
+1.17.7 Heating Test (130℃)                 130℃
+
+     At the ambient temperature of 25℃ ± 2℃, charge the cell according to (1.8), and then install the test clamp
+according to (1.3.1). Put the cell into the temperature box, rise the temperature to 130℃ ±2℃ at a rate of 5 ℃/min, keep
+the temperature for 30 min and then stop heating. Observe for 1 hour. (Refer to GB/T 36276-2018 Lithium Ion Battery
+for Electrical Energy Storage)
+                  25℃ ±2℃                                1.8                              1.3.1
+                                   5 ℃/min                         130℃ ±2℃                       30 min
+   1h          GB/T 36276-2018
+
+
+
+                                                          - 30 -
+                                         -EVE Power CO., LTD Confidential Proprietary-
+
+  Model                                    Specification No.                                                Version
+                        MB31                                            PBRI-MB31-D06-01                                    A
+
+1.17.8 Thermal Runaway Test
+
+      (1) At the ambient temperature of 25℃ ± 2℃, charge the cell according to (1.8), and then install the test clamp
+according to (1.3.1).
+      (1)               25℃ ±2℃                                 1.8                               1.3.1
+
+
+      (2) Use a flat or rod-shaped heating device, and its surface should be covered with ceramic, metal or insulating
+layer. The heating power of the heating device should be in the range of 600 W ~ 1200 W. Complete the assembly of the
+cell and the heating device, the heating device should be in direct contact with the cell, and the size of the heating device
+should not be larger than the heated surface of the cell; Install a temperature monitor, and the detection point temperature
+sensor is arranged on the far side of the principle heat conduction. That is, on the opposite side of the heating device. (see
+the picture below) The temperature data sampling interval should be shorter than 1 s, the accuracy should be ± 2℃, and
+the diameter of the temperature sensor tip should be less than 1 mm.
+      (2)                                                                                                             600 W ~
+1200 W
+                                                                                                                        (
+  )                                   1s                   ±2℃                                       1 mm
+      (3) After the cell is fully charged, continue to charge for 12 minutes at a constant current of 1C.
+      (3)                                  1C         12 min
+      (4) Start the heating device and continue to heat the test object with its maximum power. When thermal runaway
+occurs or the temperature of the monitoring point reaches 300°C, stop heating and turn off the heating device.
+      (4)                                                                                                             300℃
+
+
+      (5) Stop the test whenever fire of explosion occurs within or after the heating process for 1 h.
+      a) The test object generates a pressure drop;
+      b) The temperature of the monitoring point reaches the protection temperature of the cell;
+      c) Temperature rise rate of monitoring points ≥ 1℃/s.
+      (5)                           1h
+      a)
+      b)
+      c)                       dT/dt ≥ 1℃/s
+      When a) & c) or b) & c) occurs, it is determined that the cell is thermally out of control. (Refer to GB/T 36276-2018
+Lithium Ion Battery for Electrical Energy Storage)
+            a &c         b &c                                            GB/T 36276-2018
+
+
+
+                                                             - 31 -
+                      -EVE Power CO., LTD Confidential Proprietary-
+
+Model                    Specification No.                                                  Version
+               MB31                                             PBRI-MB31-D06-01                             A
+
+        cell          Cylindrical cell-I       Cylindrical cell-II
+
+
+                                                                             Heating unit
+
+                                                                             Heating unit(resistance wire)
+
+                                                                             Temperature monitor
+
+
+
+
+                               Fig. 7 Diagram of thermal runaway test
+                                           7
+
+
+
+
+                                                  - 32 -
+

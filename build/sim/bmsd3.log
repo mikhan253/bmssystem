@@ -1,0 +1,82 @@
+16:57:05.951 WARN  SCHED_FIFO-Prioritaet 20 nicht gesetzt: Operation not permitted
+16:57:05.951 INFO  Simulation aktiv (6 Packs, Last 25.0 A)
+16:57:05.952 INFO  bmsd bereit: 6 Packs, Zyklus 250 ms, ShMem /bmsd_v1
+16:57:06.202 DEBUG SIM step 1 net=25.0 connected=0 pre=0 mos0=0 bus=52.57
+16:57:06.202 INFO  Pack 1: PB7170 erkannt (TOP_STATUS=0x6000)
+16:57:06.202 INFO  Pack 1: AFE PROBE -> CONFIGURE
+16:57:06.202 INFO  Pack 2: PB7170 erkannt (TOP_STATUS=0x6000)
+16:57:06.202 INFO  Pack 2: AFE PROBE -> CONFIGURE
+16:57:06.202 INFO  Pack 3: PB7170 erkannt (TOP_STATUS=0x6000)
+16:57:06.202 INFO  Pack 3: AFE PROBE -> CONFIGURE
+16:57:06.202 INFO  Pack 4: PB7170 erkannt (TOP_STATUS=0x6000)
+16:57:06.202 INFO  Pack 4: AFE PROBE -> CONFIGURE
+16:57:06.202 INFO  Pack 5: PB7170 erkannt (TOP_STATUS=0x6000)
+16:57:06.202 INFO  Pack 5: AFE PROBE -> CONFIGURE
+16:57:06.202 INFO  Pack 6: PB7170 erkannt (TOP_STATUS=0x6000)
+16:57:06.202 INFO  Pack 6: AFE PROBE -> CONFIGURE
+16:57:06.452 DEBUG SIM step 2 net=25.0 connected=0 pre=0 mos0=0 bus=46.39
+16:57:06.452 INFO  Pack 1: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+16:57:06.452 INFO  Pack 2: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+16:57:06.452 INFO  Pack 3: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+16:57:06.452 INFO  Pack 4: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+16:57:06.452 INFO  Pack 5: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+16:57:06.452 INFO  Pack 6: AFE CONFIGURE -> DIAGNOSE: Konfiguration geschrieben
+16:57:06.702 DEBUG SIM step 3 net=25.0 connected=0 pre=0 mos0=0 bus=40.94
+16:57:06.952 DEBUG SIM step 4 net=25.0 connected=0 pre=0 mos0=0 bus=36.13
+16:57:07.202 DEBUG SIM step 5 net=25.0 connected=0 pre=0 mos0=0 bus=31.88
+16:57:07.202 INFO  Pack 1: Diagnose erfolgreich
+16:57:07.202 INFO  Pack 1: AFE DIAGNOSE -> READY
+16:57:07.202 INFO  Pack 2: Diagnose erfolgreich
+16:57:07.202 INFO  Pack 2: AFE DIAGNOSE -> READY
+16:57:07.202 INFO  Pack 3: Diagnose erfolgreich
+16:57:07.202 INFO  Pack 3: AFE DIAGNOSE -> READY
+16:57:07.202 INFO  Pack 4: Diagnose erfolgreich
+16:57:07.202 INFO  Pack 4: AFE DIAGNOSE -> READY
+16:57:07.202 INFO  Pack 5: Diagnose erfolgreich
+16:57:07.202 INFO  Pack 5: AFE DIAGNOSE -> READY
+16:57:07.202 INFO  Pack 6: Diagnose erfolgreich
+16:57:07.202 INFO  Pack 6: AFE DIAGNOSE -> READY
+16:57:07.452 DEBUG SIM step 6 net=25.0 connected=0 pre=0 mos0=0 bus=28.14
+16:57:07.452 INFO  Pack 1: Freigabe laden=1 entladen=0
+16:57:07.452 INFO  Pack 1: AFE READY -> RUN
+16:57:07.452 INFO  Pack 2: AFE READY -> RUN
+16:57:07.452 INFO  Pack 3: AFE READY -> RUN
+16:57:07.452 INFO  Pack 4: AFE READY -> RUN
+16:57:07.452 INFO  Pack 5: AFE READY -> RUN
+16:57:07.452 INFO  Pack 6: AFE READY -> RUN
+16:57:07.702 DEBUG SIM step 7 net=25.0 connected=0 pre=0 mos0=0 bus=24.83
+16:57:07.702 INFO  Pack 1: Leistungsstufe PRECHARGE
+16:57:07.702 INFO  Pack 2: Freigabe laden=1 entladen=0
+16:57:07.702 INFO  Pack 2: Leistungsstufe PRECHARGE
+16:57:07.952 DEBUG SIM step 8 net=25.0 connected=0 pre=2 mos0=4 bus=21.91
+16:57:07.952 INFO  Pack 3: Freigabe laden=1 entladen=0
+16:57:07.952 INFO  Pack 3: Leistungsstufe PRECHARGE
+16:57:08.202 DEBUG SIM step 9 net=25.0 connected=0 pre=3 mos0=4 bus=41.95
+16:57:08.202 INFO  Pack 4: Freigabe laden=1 entladen=0
+16:57:08.202 INFO  Pack 4: Leistungsstufe PRECHARGE
+16:57:08.452 DEBUG SIM step 10 net=25.0 connected=0 pre=4 mos0=4 bus=48.83
+16:57:08.452 INFO  Pack 5: Freigabe laden=1 entladen=0
+16:57:08.452 INFO  Pack 5: Leistungsstufe PRECHARGE
+16:57:08.702 DEBUG SIM step 11 net=25.0 connected=0 pre=5 mos0=4 bus=51.18
+16:57:08.702 INFO  Pack 1: Leistungsstufe ON
+16:57:08.702 INFO  Pack 2: Leistungsstufe ON
+16:57:08.702 INFO  Pack 3: Leistungsstufe ON
+16:57:08.702 INFO  Pack 4: Leistungsstufe ON
+16:57:08.702 INFO  Pack 5: Leistungsstufe ON
+16:57:08.702 INFO  Pack 6: Freigabe laden=1 entladen=0
+16:57:08.702 INFO  Pack 6: Leistungsstufe ON
+16:57:08.952 DEBUG SIM step 12 net=25.0 connected=0 pre=0 mos0=2 bus=51.97
+16:57:09.202 DEBUG SIM step 13 net=25.0 connected=0 pre=0 mos0=2 bus=45.87
+16:57:09.452 DEBUG SIM step 14 net=25.0 connected=0 pre=0 mos0=2 bus=40.48
+16:57:09.702 DEBUG SIM step 15 net=25.0 connected=0 pre=0 mos0=2 bus=35.72
+16:57:09.952 DEBUG SIM step 16 net=25.0 connected=0 pre=0 mos0=2 bus=31.52
+16:57:10.202 DEBUG SIM step 17 net=25.0 connected=0 pre=0 mos0=2 bus=27.82
+16:57:10.452 DEBUG SIM step 18 net=25.0 connected=0 pre=0 mos0=2 bus=24.55
+16:57:10.702 DEBUG SIM step 19 net=25.0 connected=0 pre=0 mos0=2 bus=21.67
+16:57:10.952 DEBUG SIM step 20 net=25.0 connected=0 pre=0 mos0=2 bus=19.12
+16:57:11.202 DEBUG SIM step 21 net=25.0 connected=0 pre=0 mos0=2 bus=16.87
+16:57:11.452 DEBUG SIM step 22 net=25.0 connected=0 pre=0 mos0=2 bus=14.89
+16:57:11.702 DEBUG SIM step 23 net=25.0 connected=0 pre=0 mos0=2 bus=13.14
+16:57:11.950 INFO  Signal 15: fahre herunter
+16:57:11.950 INFO  bmsd wird beendet
+16:57:11.975 INFO  Persistente Zustände gespeichert
